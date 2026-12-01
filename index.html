@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -21,10 +21,1150 @@
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
   </head>
-  <body class="bg-[#070709] text-[#F4F4F5] antialiased selection:bg-[#F2B705] selection:text-[#070709]">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <div id="top" class="page-shell">
+      <!-- Sticky Top Navigation -->
+      <header class="site-header">
+        <div class="container header-inner">
+          <!-- Zone 1: Single-line Brand Wordmark -->
+          <a href="#top" class="brand-wordmark">Ragim Maskey</a>
+
+          <!-- Zone 2: Concise Single-Line Navigation Links -->
+          <nav aria-label="Primary Navigation" class="desktop-nav">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#showcase" class="nav-link">Showcase</a>
+            <a href="#contact" class="nav-link">Contact</a>
+          </nav>
+
+          <!-- Zone 3: Primary Action & Mobile Toggle -->
+          <div class="header-actions">
+            <button
+              type="button"
+              class="btn-primary btn-header"
+              data-open-inquiry="UI/UX"
+            >
+              Start a Project
+            </button>
+
+            <button
+              type="button"
+              id="mobile-menu-toggle"
+              aria-label="Open menu"
+              aria-expanded="false"
+              aria-controls="mobile-menu"
+              class="mobile-menu-btn"
+            >
+              <svg
+                id="icon-menu-open"
+                class="icon-20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <line x1="4" x2="20" y1="12" y2="12" />
+                <line x1="4" x2="20" y1="6" y2="6" />
+                <line x1="4" x2="20" y1="18" y2="18" />
+              </svg>
+              <svg
+                id="icon-menu-close"
+                class="icon-20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                hidden
+              >
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="mobile-drawer" hidden>
+          <nav aria-label="Mobile Navigation" class="mobile-nav">
+            <a href="#about" class="mobile-nav-link" data-close-mobile-menu>About</a>
+            <a href="#showcase" class="mobile-nav-link" data-close-mobile-menu>Showcase</a>
+            <a href="#contact" class="mobile-nav-link" data-close-mobile-menu>Contact</a>
+            <button
+              type="button"
+              class="btn-primary btn-mobile-cta"
+              data-open-inquiry="UI/UX"
+              data-close-mobile-menu
+            >
+              Start a Project
+            </button>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <!-- 1. Split-Screen Editorial Hero -->
+        <section class="container hero-section">
+          <div class="hero-grid">
+            <!-- Left Typographic Anchor -->
+            <div class="hero-left">
+              <div>
+                <h1 class="hero-title hero-animate" style="--stagger: 0.05s">
+                  <span class="hero-kicker">WHAT I DO</span>
+                  UI/UX &amp;<br />Graphic Design
+                </h1>
+
+                <p class="hero-bio hero-animate" style="--stagger: 0.14s">
+                  I&apos;m Ragim Maskey, a Kathmandu-based UI/UX and Graphic Designer with 5+ years of experience creating intuitive interfaces, functional digital products, and impactful visual identities.
+                </p>
+
+                <div class="hero-cta-wrap hero-animate" style="--stagger: 0.23s">
+                  <a href="#showcase" class="btn-primary btn-lg">
+                    <span>Explore Selected Works</span>
+                    <svg
+                      class="icon-16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m7 7 10 10" />
+                      <path d="M17 7v10H7" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Quiet Editorial Footnote inside Hero Left -->
+              <div class="hero-footnote hero-animate" style="--stagger: 0.32s">
+                <span>UI/UX &amp; Graphic Designer · Dibtech Business Solutions</span>
+                <span class="hero-footnote-email">ragimmaskey@gmail.com</span>
+              </div>
+            </div>
+
+            <!-- Right Studio Portrait -->
+            <div class="hero-right hero-animate" style="--stagger: 0.18s">
+              <div class="hero-portrait-card">
+                <img
+                  src="assets/images/profile/hero-2.png"
+                  alt="Portrait of Ragim Maskey, UI/UX and graphic designer"
+                  referrerpolicy="no-referrer"
+                  class="hero-portrait-img"
+                  data-resilient-img
+                  data-fallback-title="Ragim Maskey · UI/UX &amp; Graphic Designer"
+                />
+                <div class="hero-portrait-overlay">
+                  <div class="hero-portrait-caption">
+                    Ragim Maskey · Kathmandu, Nepal
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Subtle Editorial Ribbon Divider -->
+        <div aria-hidden="true" class="marquee-band">
+          <div class="animate-editorial-marquee marquee-track">
+            <span class="marquee-item"><span>android pos system</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>barber pos application</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>coca-cola nepal mobile</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>travel &amp; tour booking</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>wordpress &amp; elementor</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>dibtech business solutions</span><span class="marquee-dot">·</span></span>
+
+            <span class="marquee-item"><span>android pos system</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>barber pos application</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>coca-cola nepal mobile</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>travel &amp; tour booking</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>wordpress &amp; elementor</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>dibtech business solutions</span><span class="marquee-dot">·</span></span>
+
+            <span class="marquee-item"><span>android pos system</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>barber pos application</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>coca-cola nepal mobile</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>travel &amp; tour booking</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>wordpress &amp; elementor</span><span class="marquee-dot">·</span></span>
+            <span class="marquee-item"><span>dibtech business solutions</span><span class="marquee-dot">·</span></span>
+          </div>
+        </div>
+
+        <!-- 3. About, Experience, Education & Design Stack -->
+        <section id="about" class="container about-section">
+          <div class="section-header-centered">
+            <p class="eyebrow">Resume &amp; Background</p>
+            <h2 class="section-heading">
+              Experience across product design, branding, and motion.
+            </h2>
+          </div>
+
+          <!-- Row 1: Illustrated Profile + Core Design Stack -->
+          <div class="about-row-1">
+            <div class="profile-card">
+              <div class="profile-card-top">
+                <div class="profile-avatar-box">
+                  <img
+                    src="assets/images/profile/hero-1.png"
+                    alt="Illustrated avatar of Ragim Maskey"
+                    referrerpolicy="no-referrer"
+                    class="profile-avatar-img"
+                    data-resilient-img
+                    data-fallback-title="Ragim Maskey"
+                  />
+                </div>
+                <div>
+                  <div class="profile-availability">Freelance &amp; Full-time</div>
+                  <h3 class="profile-name">Ragim Maskey</h3>
+                  <p class="profile-role">UI/UX &amp; Graphic Designer</p>
+                </div>
+              </div>
+
+              <div class="profile-meta-grid">
+                <div>
+                  <div class="meta-label">Location</div>
+                  <div class="meta-value">Bafal, Kathmandu, Nepal</div>
+                </div>
+                <div>
+                  <div class="meta-label">Phone</div>
+                  <div class="meta-value meta-mono tabular-nums">9840411354</div>
+                </div>
+                <div class="meta-span-2">
+                  <div class="meta-label">Email</div>
+                  <div class="meta-value meta-mono">ragimmaskey@gmail.com</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Design Tools & Proficiencies -->
+            <div class="stack-card">
+              <p class="eyebrow">Tools &amp; Technologies</p>
+              <h3 class="stack-title">Core Design Stack</h3>
+
+              <div class="skills-grid">
+                <div>
+                  <div class="skill-row">
+                    <span class="skill-name">Figma</span>
+                    <span class="skill-pct">95%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" style="width: 95%"></div></div>
+                </div>
+                <div>
+                  <div class="skill-row">
+                    <span class="skill-name">UI/UX Design</span>
+                    <span class="skill-pct">90%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" style="width: 90%"></div></div>
+                </div>
+                <div>
+                  <div class="skill-row">
+                    <span class="skill-name">Photoshop</span>
+                    <span class="skill-pct">90%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" style="width: 90%"></div></div>
+                </div>
+                <div>
+                  <div class="skill-row">
+                    <span class="skill-name">Adobe XD</span>
+                    <span class="skill-pct">85%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" style="width: 85%"></div></div>
+                </div>
+                <div>
+                  <div class="skill-row">
+                    <span class="skill-name">Illustrator</span>
+                    <span class="skill-pct">85%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" style="width: 85%"></div></div>
+                </div>
+                <div>
+                  <div class="skill-row">
+                    <span class="skill-name">WordPress &amp; Elementor</span>
+                    <span class="skill-pct">85%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" style="width: 85%"></div></div>
+                </div>
+                <div>
+                  <div class="skill-row">
+                    <span class="skill-name">After Effects</span>
+                    <span class="skill-pct">80%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" style="width: 80%"></div></div>
+                </div>
+                <div>
+                  <div class="skill-row">
+                    <span class="skill-name">HTML / CSS</span>
+                    <span class="skill-pct">75%</span>
+                  </div>
+                  <div class="skill-track"><div class="skill-fill" style="width: 75%"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 2: Work Experience & Education -->
+          <div class="about-row-2">
+            <!-- Work Experience List -->
+            <div>
+              <h3 class="timeline-heading">Work Experience</h3>
+              <div class="timeline-list">
+                <div class="timeline-item">
+                  <div class="timeline-year">March 2025 — Present</div>
+                  <div class="timeline-role">UI/UX &amp; Graphic Designer</div>
+                  <div class="timeline-org">Dibtech Business Solutions</div>
+                  <p class="timeline-desc">
+                    Design responsive web and mobile interfaces in Figma, including a complete Android POS system and a Barber POS application. Revamped an existing POS product for better navigation and UI consistency, and build WordPress sites with Elementor and WooCommerce.
+                  </p>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-year">March 2024 — January 2025</div>
+                  <div class="timeline-role">UI/UX Designer</div>
+                  <div class="timeline-org">360 IT Hub Pvt. Ltd</div>
+                  <p class="timeline-desc">
+                    Designed and prototyped interfaces for new product features using Figma and Adobe XD, and worked closely with app and front-end developers to keep implementation consistent and pixel-perfect.
+                  </p>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-year">March 2022 — March 2024</div>
+                  <div class="timeline-role">Sr. Graphic Designer</div>
+                  <div class="timeline-org">Classictech Pvt. Ltd</div>
+                  <p class="timeline-desc">
+                    Conceptualized GIF animations, videos, and social channels for product brands, delivered motion graphics and TVC ads for media, and produced UI/UX design for IPTV and mobile apps.
+                  </p>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-year">August 2020 — July 2022</div>
+                  <div class="timeline-role">Graphic Designer &amp; Digital Marketing</div>
+                  <div class="timeline-org">Innovative Desk Nepal Pvt. Ltd</div>
+                  <p class="timeline-desc">
+                    Created social media profile graphics for target marketing, prepared and revised illustrations with clients, and planned social media campaigns from content ideas through budgeting.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Education List -->
+            <div>
+              <h3 class="timeline-heading">Education</h3>
+              <div class="timeline-list">
+                <div class="timeline-item">
+                  <div class="timeline-year">2023 — 2025</div>
+                  <div class="timeline-role">Master of Computer Science</div>
+                  <div class="timeline-org">Lincoln International College</div>
+                  <p class="timeline-desc">
+                    Master&apos;s degree in computer science, deepening the technical foundation behind my design work.
+                  </p>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-year">2017 — 2020</div>
+                  <div class="timeline-role">Bachelor Sc. (Hons) Computing</div>
+                  <div class="timeline-org">IIMS College, Putalisadak</div>
+                  <p class="timeline-desc">
+                    Honours degree in computing covering programming, databases, and web fundamentals.
+                  </p>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-year">2014 — 2016</div>
+                  <div class="timeline-role">Intermediate Degree</div>
+                  <div class="timeline-org">Everest International College, Soaltee Mode</div>
+                  <p class="timeline-desc">
+                    Studied computer science in the field of management.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. Interactive Project Showcase & Visual Archive -->
+        <section id="showcase" class="showcase-section">
+          <div class="container showcase-inner">
+            <!-- Showcase Header & Category Filter Strip -->
+            <div class="showcase-header-stack">
+              <div class="section-header-centered">
+                <p class="eyebrow">Project Showcase</p>
+                <h2 class="section-heading">Project</h2>
+                <p class="showcase-subtitle">Selected work</p>
+              </div>
+
+              <!-- Centered Category Filter Buttons -->
+              <div class="tablist-wrap">
+                <div
+                  role="tablist"
+                  aria-label="Filter showcase by category"
+                  class="showcase-tablist"
+                >
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected="true"
+                    class="showcase-tab is-active"
+                    data-showcase-tab="all"
+                  >
+                    All Projects
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    class="showcase-tab"
+                    data-showcase-tab="uiux-app"
+                  >
+                    UI/UX &amp; Application Design
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    class="showcase-tab"
+                    data-showcase-tab="branding-logo"
+                  >
+                    Branding &amp; Logo Design
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    class="showcase-tab"
+                    data-showcase-tab="graphic-advertising"
+                  >
+                    Graphic Design &amp; Advertising
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Showcase Grid (Rendered by script.js) -->
+            <div
+              id="showcase-grid"
+              role="list"
+              aria-label="Project visual showcase"
+              class="showcase-grid"
+            ></div>
+          </div>
+        </section>
+      </main>
+
+      <!-- 5. Contact & Editorial Footer -->
+      <footer id="contact" class="site-footer">
+        <div class="container footer-inner">
+          <div class="footer-cta-stack">
+            <div class="section-header-centered">
+              <p class="eyebrow">Available for Freelance &amp; Full-Time</p>
+              <h2 class="section-heading">
+                Have a project in mind? Let&apos;s build something great together.
+              </h2>
+              <p class="footer-desc">
+                Send a message with your product or brand goals, or reach me directly in Kathmandu at <span class="mono-highlight tabular-nums">9840411354</span> — I reply within 24 hours.
+              </p>
+            </div>
+
+            <div class="footer-actions">
+              <button
+                type="button"
+                class="btn-primary btn-lg"
+                data-open-inquiry="UI/UX"
+              >
+                Hire Me
+              </button>
+
+              <button
+                type="button"
+                id="footer-copy-email"
+                class="btn-secondary btn-lg"
+              >
+                <svg
+                  id="footer-copy-icon"
+                  class="icon-16 icon-muted"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <svg
+                  id="footer-check-icon"
+                  class="icon-16 icon-saffron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  hidden
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+                <span id="footer-copy-label">ragimmaskey@gmail.com</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <div>
+              © 2026 Ragim Maskey <span aria-hidden="true">·</span> Bafal, Kathmandu, Nepal <span aria-hidden="true">·</span> All rights reserved.
+            </div>
+
+            <div class="footer-links">
+              <a
+                href="https://github.com/Ragim1/Profile"
+                target="_blank"
+                rel="noreferrer"
+                class="footer-link"
+              >
+                GitHub
+              </a>
+              <a
+                href="https://dribbble.com"
+                target="_blank"
+                rel="noreferrer"
+                class="footer-link"
+              >
+                Dribbble
+              </a>
+              <a href="tel:9840411354" class="footer-link meta-mono tabular-nums">
+                9840411354
+              </a>
+              <a href="mailto:ragimmaskey@gmail.com" class="footer-link footer-link-accent">
+                Email
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Fullscreen Lightbox Modal -->
+      <div
+        id="showcase-lightbox"
+        class="lightbox-backdrop"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="lightbox-title"
+        hidden
+      >
+        <div class="lightbox-topbar">
+          <div class="lightbox-meta">
+            <span id="lightbox-index" class="lightbox-index">01</span>
+            <span aria-hidden="true">·</span>
+            <span id="lightbox-title" class="lightbox-title"></span>
+            <span class="lightbox-sep sm-inline" aria-hidden="true">·</span>
+            <span id="lightbox-format" class="lightbox-format sm-inline"></span>
+          </div>
+
+          <button
+            type="button"
+            id="lightbox-close"
+            aria-label="Close fullscreen lightbox"
+            class="btn-close-sm"
+          >
+            <span>Close</span>
+            <svg
+              class="icon-16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="lightbox-stage">
+          <div class="lightbox-img-wrap">
+            <img
+              id="lightbox-img"
+              src=""
+              alt=""
+              referrerpolicy="no-referrer"
+              class="lightbox-img"
+            />
+
+            <button
+              type="button"
+              id="lightbox-photo-prev"
+              aria-label="Previous project photo"
+              class="lightbox-photo-arrow is-left"
+              hidden
+            >
+              <svg
+                class="icon-20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              id="lightbox-photo-next"
+              aria-label="Next project photo"
+              class="lightbox-photo-arrow is-right"
+              hidden
+            >
+              <svg
+                class="icon-20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+
+          <div id="lightbox-thumbs" class="lightbox-thumbs" hidden></div>
+        </div>
+
+        <div class="lightbox-bottombar">
+          <p class="lightbox-caption">
+            <span id="lightbox-photo-counter" class="lightbox-photo-counter" hidden></span>
+            <span id="lightbox-caption-text"></span>
+          </p>
+
+          <div class="lightbox-controls">
+            <a
+              id="lightbox-behance-link"
+              href="#"
+              target="_blank"
+              rel="noreferrer"
+              class="btn-outline-sm"
+              hidden
+            >
+              <span>View on Behance</span>
+              <svg
+                class="icon-14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </a>
+
+            <button
+              type="button"
+              id="lightbox-open-study"
+              class="btn-primary btn-sm"
+            >
+              <span>Open Case Study</span>
+              <svg
+                class="icon-14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              id="lightbox-project-prev"
+              class="btn-outline-sm"
+            >
+              <svg
+                class="icon-14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m12 19-7-7 7-7" />
+                <path d="M19 12H5" />
+              </svg>
+              <span>Previous</span>
+            </button>
+
+            <button
+              type="button"
+              id="lightbox-project-next"
+              class="btn-outline-sm"
+            >
+              <span>Next</span>
+              <svg
+                class="icon-14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Case Study Drawer -->
+      <div
+        id="case-study-drawer"
+        class="drawer-root"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="case-study-drawer-title"
+        hidden
+      >
+        <button
+          type="button"
+          id="drawer-backdrop"
+          aria-label="Close case study drawer"
+          class="modal-backdrop"
+        ></button>
+
+        <aside class="drawer-panel">
+          <div class="drawer-header">
+            <div class="drawer-meta-top">
+              <span id="drawer-index" class="drawer-index">01 / 24</span>
+              <span aria-hidden="true">·</span>
+              <span id="drawer-client" class="drawer-client"></span>
+            </div>
+
+            <button
+              type="button"
+              id="drawer-close"
+              aria-label="Close drawer"
+              class="btn-close-sm"
+            >
+              <span>Close</span>
+              <svg
+                class="icon-16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+
+          <div id="drawer-scroll-body" class="drawer-body">
+            <div class="drawer-kicker-row">
+              <span id="drawer-disciplines" class="drawer-disciplines"></span>
+              <span aria-hidden="true">·</span>
+              <span id="drawer-role"></span>
+              <span aria-hidden="true">·</span>
+              <span id="drawer-location"></span>
+              <span aria-hidden="true">·</span>
+              <span id="drawer-year" class="meta-mono tabular-nums"></span>
+            </div>
+
+            <h2 id="case-study-drawer-title" class="drawer-title"></h2>
+            <p id="drawer-subtitle" class="drawer-subtitle"></p>
+
+            <div class="drawer-media-wrap">
+              <div class="drawer-frame-box">
+                <img
+                  id="drawer-main-img"
+                  src=""
+                  alt=""
+                  referrerpolicy="no-referrer"
+                  class="drawer-main-img"
+                />
+              </div>
+              <div id="drawer-thumbs" class="drawer-thumbs" hidden></div>
+            </div>
+
+            <div
+              role="tablist"
+              aria-label="Case study sections"
+              class="drawer-tablist"
+            >
+              <button
+                type="button"
+                role="tab"
+                aria-selected="true"
+                class="drawer-tab is-active"
+                data-drawer-tab="overview"
+              >
+                Overview &amp; Challenge
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                class="drawer-tab"
+                data-drawer-tab="system"
+              >
+                Visual System &amp; Craft
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                class="drawer-tab"
+                data-drawer-tab="outcomes"
+              >
+                Outcomes &amp; Impact
+              </button>
+            </div>
+
+            <div id="drawer-tab-content" class="drawer-tab-content"></div>
+          </div>
+
+          <div class="drawer-footer">
+            <div class="drawer-nav-btns">
+              <button
+                type="button"
+                id="drawer-prev"
+                aria-label="Previous case study"
+                class="btn-outline-sm"
+              >
+                <svg
+                  class="icon-14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m12 19-7-7 7-7" />
+                  <path d="M19 12H5" />
+                </svg>
+                <span>Previous</span>
+              </button>
+
+              <button
+                type="button"
+                id="drawer-next"
+                aria-label="Next case study"
+                class="btn-outline-sm"
+              >
+                <span>Next</span>
+                <svg
+                  class="icon-14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+
+            <button
+              type="button"
+              id="drawer-similar-btn"
+              class="btn-primary btn-sm"
+            >
+              Discuss a Similar Project
+            </button>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Interactive Project Inquiry Modal -->
+      <div
+        id="inquiry-modal"
+        class="inquiry-root"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="inquiry-modal-title"
+        hidden
+      >
+        <button
+          type="button"
+          id="inquiry-backdrop"
+          aria-label="Close inquiry modal"
+          class="modal-backdrop"
+        ></button>
+
+        <div class="inquiry-panel">
+          <div class="inquiry-header">
+            <div>
+              <p class="eyebrow">Studio Inquiry · Kathmandu &amp; Remote</p>
+              <h2 id="inquiry-modal-title" class="inquiry-title">
+                Start a Project with Ragim
+              </h2>
+            </div>
+
+            <button
+              type="button"
+              id="inquiry-close"
+              aria-label="Close modal"
+              class="inquiry-close-btn"
+            >
+              <svg
+                class="icon-16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Form View -->
+          <form id="inquiry-form" class="inquiry-form" novalidate>
+            <div>
+              <label class="field-label">Primary Discipline</label>
+              <div class="scope-grid">
+                <button type="button" class="scope-btn is-active" data-scope="UI/UX">
+                  UI/UX
+                </button>
+                <button type="button" class="scope-btn" data-scope="Graphic Design">
+                  Graphic Design
+                </button>
+                <button type="button" class="scope-btn" data-scope="Web Solutions">
+                  Web Solutions
+                </button>
+                <button type="button" class="scope-btn" data-scope="Full Studio Retainer">
+                  Full Studio Retainer
+                </button>
+              </div>
+            </div>
+
+            <div class="input-grid-2">
+              <div>
+                <label for="inquiry-name" class="field-label">Your Name</label>
+                <input
+                  id="inquiry-name"
+                  type="text"
+                  placeholder="Aarav Shrestha"
+                  class="text-input"
+                />
+              </div>
+
+              <div>
+                <label for="inquiry-email" class="field-label">Email Address</label>
+                <input
+                  id="inquiry-email"
+                  type="email"
+                  placeholder="you@company.com"
+                  class="text-input"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label class="field-label">Target Timeline</label>
+              <div class="timeline-options">
+                <button type="button" class="timeline-btn" data-timeline="2–4 Weeks">
+                  2–4 Weeks
+                </button>
+                <button
+                  type="button"
+                  class="timeline-btn is-active"
+                  data-timeline="1–2 Months"
+                >
+                  1–2 Months
+                </button>
+                <button
+                  type="button"
+                  class="timeline-btn"
+                  data-timeline="Ongoing Partnership"
+                >
+                  Ongoing Partnership
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <label for="inquiry-brief" class="field-label">
+                Project Brief &amp; Goals
+              </label>
+              <textarea
+                id="inquiry-brief"
+                rows="4"
+                placeholder="Share your product stage, scope, or website goals..."
+                class="textarea-input"
+              ></textarea>
+            </div>
+
+            <p id="inquiry-error" role="alert" class="form-error" hidden></p>
+
+            <div class="inquiry-form-footer">
+              <button
+                type="button"
+                id="inquiry-copy-inline"
+                class="copy-inline-btn"
+              >
+                <svg
+                  class="icon-14"
+                  data-copy-icon
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <svg
+                  class="icon-14 icon-saffron"
+                  data-check-icon
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  hidden
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+                <span data-copy-text>Copy ragimmaskey@gmail.com</span>
+              </button>
+
+              <button type="submit" class="btn-primary btn-md">
+                Prepare Project Brief
+              </button>
+            </div>
+          </form>
+
+          <!-- Confirmation View -->
+          <div id="inquiry-success" class="inquiry-success" hidden>
+            <div class="success-icon-box">
+              <svg
+                class="icon-20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+            </div>
+
+            <div>
+              <h3 id="inquiry-success-title" class="success-title">
+                Brief Prepared
+              </h3>
+              <p id="inquiry-success-desc" class="success-desc"></p>
+            </div>
+
+            <div class="success-actions">
+              <a
+                id="inquiry-mailto-link"
+                href="#"
+                class="btn-primary btn-md"
+              >
+                <svg
+                  class="icon-16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span>Send via Email App</span>
+              </a>
+
+              <button
+                type="button"
+                id="inquiry-copy-success"
+                class="btn-secondary btn-md"
+              >
+                <svg
+                  class="icon-16 icon-muted"
+                  data-copy-icon
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <svg
+                  class="icon-16 icon-saffron"
+                  data-check-icon
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  hidden
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+                <span data-copy-text>ragimmaskey@gmail.com</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </body>
 </html>
-
