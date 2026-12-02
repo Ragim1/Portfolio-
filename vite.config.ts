@@ -13,18 +13,27 @@ export default defineConfig(() => {
             return;
           }
           const distDir = path.resolve(__dirname, 'dist');
-          const scriptSrc = path.resolve(__dirname, 'script.js');
+          if (!fs.existsSync(distDir)) {
+            return;
+          }
+          const filesToCopy = [
+            'script.js',
+            'robots.txt',
+            'sitemap.xml',
+            'site.webmanifest',
+          ];
+          for (const filename of filesToCopy) {
+            const srcFile = path.resolve(__dirname, filename);
+            if (fs.existsSync(srcFile)) {
+              fs.copyFileSync(srcFile, path.resolve(distDir, filename));
+            }
+          }
           const assetsSrc = path.resolve(__dirname, 'assets');
-          if (fs.existsSync(distDir)) {
-            if (fs.existsSync(scriptSrc)) {
-              fs.copyFileSync(scriptSrc, path.resolve(distDir, 'script.js'));
-            }
-            if (fs.existsSync(assetsSrc)) {
-              fs.cpSync(assetsSrc, path.resolve(distDir, 'assets'), {
-                recursive: true,
-                force: true,
-              });
-            }
+          if (fs.existsSync(assetsSrc)) {
+            fs.cpSync(assetsSrc, path.resolve(distDir, 'assets'), {
+              recursive: true,
+              force: true,
+            });
           }
         },
       },

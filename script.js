@@ -46,7 +46,7 @@
         'Mobile and web blood bank UI streamlining donor onboarding, urgent blood-type requests, and rapid life-saving coordination.',
       discipline: 'UI/UX',
       format: 'Mobile App & Platform UI · Figma',
-      image: 'assets/images/behance_blood_cover.png',
+      image: 'assets/images/optimized/blood-donation-platform-ui-ux-design.webp',
       imageAlt: 'Blood Bank Donate blood, Donate life mobile platform UI/UX design',
       imageFit: 'contain',
       imageBgClass: 'bg-white p-3',
@@ -62,7 +62,7 @@
         'Expressive mobile onboarding and personality-driven match discovery designed with warm rose-magenta hierarchy.',
       discipline: 'UI/UX',
       format: 'Mobile App UI/UX · Onboarding & Flows',
-      image: 'assets/images/behance_dating_cover.jpg',
+      image: 'assets/images/optimized/connecting-hearts-dating-app-ui-ux-design.webp',
       imageAlt: 'Connecting Hearts Dating App onboarding UI mobile screens',
       imageFit: 'contain',
       imageBgClass: 'bg-white p-3',
@@ -78,7 +78,7 @@
         'Compassionate web experience for children with special needs, pairing mission storytelling with clear charity project cards.',
       discipline: 'UI/UX',
       format: 'NGO Web UI/UX · Responsive Desktop',
-      image: 'assets/images/behance_ngo_cover.png',
+      image: 'assets/images/optimized/bringing-joy-ngo-website-ui-ux-design.webp',
       imageAlt: 'Bringing Joy to Every Child NGO website UI/UX design on laptops',
       imageFit: 'contain',
       imageBgClass: 'bg-white p-2',
@@ -94,7 +94,7 @@
         'Editorial travel booking web interface uniting scenic destination discovery with a multi-tab tours, hotels, and package search engine.',
       discipline: 'UI/UX',
       format: 'Travel Web UI/UX · Booking Engine',
-      image: 'assets/images/behance_travel_cover.jpg',
+      image: 'assets/images/optimized/explore-the-world-travel-website-ui-ux.webp',
       imageAlt: 'Explore the World travel website UI/UX design displayed on laptop',
       linkedCaseStudyId: 'explore-world-travel-ui',
       externalUrl:
@@ -108,7 +108,7 @@
         '10-foot living room launcher and live channel guide engineered for rapid D-pad navigation, VOD browsing, and instant playback.',
       discipline: 'UI/UX',
       format: 'Smart TV & IPTV Interface · 10-Foot UI',
-      image: 'assets/images/behance_iptv_cover.jpg',
+      image: 'assets/images/optimized/iptv-smart-tv-interface-ui-design.webp',
       imageAlt: 'IPTV UI Design smart television launcher, movies catalog, and channel list screens',
       linkedCaseStudyId: 'iptv-ui-design-behance',
       externalUrl: 'https://www.behance.net/gallery/203602459/IPTV-UI-Design'
@@ -121,7 +121,7 @@
         'End-to-end mobile live television streaming app featuring onboarding, favorite channels, TV guide schedules, and Nepali broadcast feeds.',
       discipline: 'UI/UX',
       format: 'Mobile Streaming App · iOS & Android UI',
-      image: 'assets/images/behance_livetv_cover.jpg',
+      image: 'assets/images/optimized/live-tv-streaming-mobile-app-ui-ux.webp',
       imageAlt: 'Live TV Streaming mobile application screens showing login, TV guide, and favorite channels',
       linkedCaseStudyId: 'live-tv-streaming-uiux',
       externalUrl:
@@ -135,7 +135,7 @@
         'Consumer loyalty microsite, QR bottle-scan promotions, and Kathmandu store locator flows designed with bold campaign visual hierarchy.',
       discipline: 'UI/UX',
       format: 'Microsite UI/UX · Campaign Visuals',
-      image: 'assets/images/repo_cocacola_mobile_1795674992140.jpg',
+      image: 'assets/images/optimized/coca-cola-nepal-microsite-mobile-ui-ux.webp',
       imageAlt: 'Coca-Cola Nepal mobile app and microsite screens',
       linkedCaseStudyId: 'cocacola-nepal-mobile'
     }
@@ -149,7 +149,7 @@
       description: 'Optical eyewear brand identity, emblem construction, and clinic mockups',
       discipline: 'Branding & Logo Design',
       format: 'Brand Identity · Logo Mockups',
-      image: 'assets/images/behance_eyewears_cover.jpg',
+      image: 'assets/images/optimized/eye-wears-optical-brand-identity-logo-mockups.webp',
       imageAlt:
         'Eye Wears optical brand identity logo, color codes 15A9F1 and 0C5FA3, and clinic mockups',
       linkedCaseStudyId: 'eyewears-optical-identity',
@@ -164,7 +164,7 @@
         'Aviation and travel brand identity with 3D office wall signage, wave pattern, and billboard mockups',
       discipline: 'Branding & Logo Design',
       format: 'Visual Identity · Logo & Mockups',
-      image: 'assets/images/behance_lovely_thumb_max_808.jpg',
+      image: 'assets/images/optimized/lovely-travels-billboard-logo-mockup.webp',
       imageAlt: 'Lovely Travels outdoor billboard logo mockup and visual identity',
       linkedCaseStudyId: 'lovely-travels-identity',
       externalUrl:
@@ -178,7 +178,7 @@
         'Custom brush script wordmark paired with red wine and cobalt cocktail glass emblems',
       discipline: 'Branding & Logo Design',
       format: 'Logo Design · Script & Emblem',
-      image: 'assets/images/behance_logo_4.jpg',
+      image: 'assets/images/optimized/drinks-com-np-wine-emblem-logo-design.webp',
       imageAlt: 'Drinks.com.np red wine glass emblem and custom script logo',
       imageFit: 'contain',
       imageBgClass: 'bg-white p-4',
@@ -193,7 +193,7 @@
         'Whirling magenta-to-indigo storytelling emblem ("Unwinding some Stories") and Kastha heritage mark',
       discipline: 'Branding & Logo Design',
       format: 'Logo Design · Cultural Emblem',
-      image: 'assets/images/behance_logo_3.jpg',
+      image: 'assets/images/optimized/bachak-studios-cultural-media-logo-design.webp',
       imageAlt: 'Bachak Studios gradient spiral dancer emblem and wordmark',
       imageFit: 'contain',
       imageBgClass: 'bg-white p-4',
@@ -208,7 +208,7 @@
         'Symmetrical twin-elephant retail mascot carrying a shopping cart for local e-commerce',
       discipline: 'Branding & Logo Design',
       format: 'Logo Design · Retail Mascot',
-      image: 'assets/images/behance_logo_6.jpg',
+      image: 'assets/images/optimized/kisimart-ecommerce-marketplace-logo-design.webp',
       imageAlt: 'KisiMart twin slate elephants balancing a shopping cart logo',
       imageFit: 'contain',
       imageBgClass: 'bg-white p-4',
@@ -223,7 +223,7 @@
         'Minimalist draped silhouette forming a cursive N monogram on deep crimson',
       discipline: 'Branding & Logo Design',
       format: 'Logo Design · Fashion Monogram',
-      image: 'assets/images/behance_logo_7.jpg',
+      image: 'assets/images/optimized/nibha-clothing-fashion-monogram-logo-design.webp',
       imageAlt:
         'Nibha Clothing white minimalist draped figure N-monogram on crimson background',
       imageFit: 'contain',
@@ -242,49 +242,49 @@
         'Multi-creative hospitality social campaign covering signature menus, lunch deals, cocktails, garden ambiance, and live music',
       discipline: 'Graphic Design',
       format: 'Social Media Posts · 6 Creatives',
-      image: 'assets/images/behance_restaurant_cover.jpg',
+      image: 'assets/images/optimized/electric-pagoda-restaurant-social-media-campaign.webp',
       imageAlt:
         'Electric Pagoda Bar & Cafe restaurant social media post campaign collection',
       imageFit: 'contain',
       imageBgClass: 'bg-[#09090B]',
       gallery: [
         {
-          src: 'assets/images/behance_restaurant_cover.jpg',
+          src: 'assets/images/optimized/electric-pagoda-restaurant-social-media-campaign.webp',
           alt: 'Electric Pagoda Bar & Cafe social media campaign flatlay overview',
           caption: 'Campaign Overview — Electric Pagoda Bar & Cafe',
           imageFit: 'cover',
           imageBgClass: 'bg-white'
         },
         {
-          src: 'assets/images/behance_restaurant_1.jpg',
+          src: 'assets/images/optimized/electric-pagoda-good-food-menu-social-post.webp',
           alt: 'Good food Good mood signature menu & cocktail social media post',
           caption: 'Good Food, Good Mood — Food & Cocktail Promo',
           imageFit: 'contain',
           imageBgClass: 'bg-white p-2'
         },
         {
-          src: 'assets/images/behance_restaurant_2.jpg',
+          src: 'assets/images/optimized/electric-pagoda-lunch-hour-offer-social-post.webp',
           alt: 'Lunch hour 15% discount culinary social media creative',
           caption: 'Lunch Hour — 15% Discount Dining Creative',
           imageFit: 'contain',
           imageBgClass: 'bg-[#161616] p-2'
         },
         {
-          src: 'assets/images/behance_restaurant_3.jpg',
+          src: 'assets/images/optimized/electric-pagoda-cocktail-happy-hour-social-post.webp',
           alt: 'Happy hour 2:00pm to 6:00pm on cocktails orange splash promo post',
           caption: 'Happy Hour on Cocktails — 2:00pm–6:00pm',
           imageFit: 'contain',
           imageBgClass: 'bg-[#F5821F] p-2'
         },
         {
-          src: 'assets/images/behance_restaurant_4.jpg',
+          src: 'assets/images/optimized/electric-pagoda-garden-ambiance-social-post.webp',
           alt: 'Keep Calm Stay Chill hexagonal outdoor garden seating creative',
           caption: 'Keep Calm Stay Chill — Garden Ambiance',
           imageFit: 'contain',
           imageBgClass: 'bg-[#141414] p-2'
         },
         {
-          src: 'assets/images/behance_restaurant_5.jpg',
+          src: 'assets/images/optimized/electric-pagoda-live-music-nights-social-post.webp',
           alt: 'Good Vibes Good Music live acoustic nights Wednesday and Friday post',
           caption: 'Good Vibes Good Music — Live Music Nights',
           imageFit: 'contain',
@@ -302,7 +302,7 @@
       description: 'Large-format display visuals and retail screen graphics',
       discipline: 'Graphic Design',
       format: 'Digital Signage · Retail Displays',
-      image: 'assets/images/showcase_tvc_signage_1795685060877.jpg',
+      image: 'assets/images/optimized/digital-signage-and-tvc-motion-production.webp',
       imageAlt: 'Digital signage display visuals and studio posters',
       linkedCaseStudyId: 'graphic-tvc-production'
     },
@@ -314,70 +314,70 @@
         'Multi-brand advertising banners & social promos for Cornitos & Coolberg, Skinella, Admandu, and Mogu Mogu',
       discipline: 'Graphic Design',
       format: 'Promotional Campaign · 9 Creatives',
-      image: 'assets/images/behance_cornitos_4.jpg',
+      image: 'assets/images/optimized/cornitos-coolberg-healthy-snack-drink-banner.webp',
       imageAlt:
         'Promotional Campaign creatives featuring Cornitos & Coolberg, Skinella, Admandu, and Mogu Mogu',
       imageFit: 'cover',
       imageBgClass: 'bg-[#121216]',
       gallery: [
         {
-          src: 'assets/images/behance_cornitos_4.jpg',
+          src: 'assets/images/optimized/cornitos-coolberg-healthy-snack-drink-banner.webp',
           alt: 'Healthy Snack with Healthy Drink Cornitos and Coolberg banner',
           caption: 'Cornitos & Coolberg — Healthy Snack with Healthy Drink Banner',
           imageFit: 'cover',
           imageBgClass: 'bg-[#121216]'
         },
         {
-          src: 'assets/images/behance_cornitos_2.jpg',
+          src: 'assets/images/optimized/cornitos-flavours-of-mexico-wide-banner.webp',
           alt: 'Exploring The Flavours of Mexico wide Cornitos banner',
           caption: 'Cornitos — Exploring The Flavours of Mexico Banner',
           imageFit: 'contain',
           imageBgClass: 'bg-[#09090B] p-2'
         },
         {
-          src: 'assets/images/behance_cornitos_3.jpg',
+          src: 'assets/images/optimized/cornitos-coolberg-combo-offer-1-banner.webp',
           alt: 'Combo Offer 1 featuring Coolberg 6-pack and Cornitos',
           caption: 'Cornitos & Coolberg — Combo Offer 1 (Rs. 1,050)',
           imageFit: 'contain',
           imageBgClass: 'bg-[#121216] p-2'
         },
         {
-          src: 'assets/images/behance_cornitos_5.jpg',
+          src: 'assets/images/optimized/cornitos-coolberg-combo-offer-3-banner.webp',
           alt: 'Combo Offer 3 family pack bundle with Coolberg merch',
           caption: 'Cornitos & Coolberg — Combo Offer 3 Family Pack',
           imageFit: 'contain',
           imageBgClass: 'bg-[#121216] p-2'
         },
         {
-          src: 'assets/images/behance_cornitos_1.jpg',
+          src: 'assets/images/optimized/cornitos-pop-n-crunch-discount-promo.webp',
           alt: 'Price Down up to 25% off Cornitos Pop n Crunch promo',
           caption: 'Cornitos Pop n Crunch — Price Down! Up to 25% Off',
           imageFit: 'contain',
           imageBgClass: 'bg-white p-2'
         },
         {
-          src: 'assets/images/behance_skinella_1.jpg',
+          src: 'assets/images/optimized/skinella-feed-your-skin-product-banner.webp',
           alt: 'Skinella Feed Your Skin product banner with Mixed Grapes face wash, Kiwi scrub, and Pomegranate toner',
           caption: 'Skinella — Feed Your Skin Product & Brand Banner',
           imageFit: 'contain',
           imageBgClass: 'bg-[#09090B] p-2'
         },
         {
-          src: 'assets/images/behance_bikesale_1.jpg',
+          src: 'assets/images/optimized/admandu-motorcycle-sale-social-media-ad.webp',
           alt: 'Need a Bike? Admandu motorcycle classifieds social post',
           caption: 'Admandu — Need a Bike? Classifieds Social Ad',
           imageFit: 'contain',
           imageBgClass: 'bg-[#09090B] p-2'
         },
         {
-          src: 'assets/images/behance_bikesale_2.jpg',
+          src: 'assets/images/optimized/admandu-car-sale-social-media-ad.webp',
           alt: 'Need a car? Admandu car classifieds social post',
           caption: 'Admandu — Need a Car? Classifieds Social Ad',
           imageFit: 'contain',
           imageBgClass: 'bg-[#09090B] p-2'
         },
         {
-          src: 'assets/images/behance_mogumogu_1.jpg',
+          src: 'assets/images/optimized/mogu-mogu-11-flavour-product-banner.webp',
           alt: 'Mogu Mogu You Gotta Chew 11-flavour product banner on icy sky-blue backdrop',
           caption: 'Mogu Mogu — 11-Flavour Product Lineup Banner',
           imageFit: 'contain',
@@ -406,16 +406,16 @@
       client: 'Dibtech Business Solutions',
       location: 'Kathmandu, Nepal',
       role: 'UI/UX & Graphic Designer',
-      coverImage: 'assets/images/repo_barber_pos_1795674991654.jpg',
+      coverImage: 'assets/images/optimized/barber-web-ordering-and-pos-ui-design.webp',
       imageAlt: 'Barber POS application booking and checkout screens',
       gallery: [
         {
-          src: 'assets/images/repo_barber_pos_1795674991654.jpg',
+          src: 'assets/images/optimized/barber-web-ordering-and-pos-ui-design.webp',
           alt: 'Barber POS appointment calendar and tablet checkout',
           caption: '01. Appointment schedule, stylist queue, and live checkout drawer'
         },
         {
-          src: 'assets/images/showcase_ui_components_1795674271181.jpg',
+          src: 'assets/images/optimized/figma-ui-component-library-design-system.webp',
           alt: 'UI component specification and state tokens',
           caption: '02. Standardized Figma component states for developer handoff'
         }
@@ -458,16 +458,16 @@
       client: 'Dibtech Business Solutions',
       location: 'Kathmandu, Nepal',
       role: 'UI/UX & Graphic Designer',
-      coverImage: 'assets/images/repo_android_pos_1795674991024.jpg',
+      coverImage: 'assets/images/optimized/android-pos-system-mobile-ui-ux-design.webp',
       imageAlt: 'Android POS system interface screens',
       gallery: [
         {
-          src: 'assets/images/repo_android_pos_1795674991024.jpg',
+          src: 'assets/images/optimized/android-pos-system-mobile-ui-ux-design.webp',
           alt: 'Android POS tablet interface displaying category grid and order summary',
           caption: '01. Revamped category navigation and instant order calculation'
         },
         {
-          src: 'assets/images/project_softone_ui_1795673550877.jpg',
+          src: 'assets/images/optimized/samrat-web-and-application-ui-dashboard.webp',
           alt: 'Ongoing system UI improvements and reporting workspace',
           caption: '02. Ongoing system UI improvements & analytics consistency'
         }
@@ -510,16 +510,16 @@
       client: 'Campaign & Microsite UI/UX',
       location: 'Kathmandu, Nepal',
       role: 'UI/UX & Graphic Designer',
-      coverImage: 'assets/images/repo_cocacola_mobile_1795674992140.jpg',
+      coverImage: 'assets/images/optimized/coca-cola-nepal-microsite-mobile-ui-ux.webp',
       imageAlt: 'Coca-Cola Nepal mobile app and microsite screens',
       gallery: [
         {
-          src: 'assets/images/repo_cocacola_mobile_1795674992140.jpg',
+          src: 'assets/images/optimized/coca-cola-nepal-microsite-mobile-ui-ux.webp',
           alt: 'Coca-Cola Nepal mobile rewards and QR bottle scan screens',
           caption: '01. Rewards ledger, festival offers, and QR bottle scan flow'
         },
         {
-          src: 'assets/images/showcase_brand_identity_1795674272220.jpg',
+          src: 'assets/images/optimized/brand-identity-guidelines-and-stationery.webp',
           alt: 'Campaign print and brand visual guidelines',
           caption: '02. Supporting visual identity and print guidelines'
         }
@@ -562,16 +562,16 @@
       client: 'BookMe World & Nepal Tourism',
       location: 'Kathmandu, Nepal',
       role: 'Web Designer & WordPress Developer',
-      coverImage: 'assets/images/regenerated_image_1795679427475.png',
+      coverImage: 'assets/images/optimized/bookme-world-himalayan-tour-booking-ui.webp',
       imageAlt: 'Kailash Mansarovar Yatra travel and tour booking platform interface',
       gallery: [
         {
-          src: 'assets/images/regenerated_image_1795679427475.png',
+          src: 'assets/images/optimized/bookme-world-himalayan-tour-booking-ui.webp',
           alt: 'Kailash Mansarovar Yatra tour package, itinerary, and booking UI screens',
           caption: '01. Mount Kailash & Kailash Mansarovar Yatra tour booking experience'
         },
         {
-          src: 'assets/images/showcase_web_mobile_pair_1795674273289.jpg',
+          src: 'assets/images/optimized/wordpress-woocommerce-responsive-web-design.webp',
           alt: 'Responsive desktop and mobile views',
           caption: '02. Responsive desktop and mobile booking layout'
         }
@@ -614,16 +614,16 @@
       client: 'Classictech & Media Platform Studies',
       location: 'Kathmandu, Nepal',
       role: 'Sr. Graphic & UI/UX Designer',
-      coverImage: 'assets/images/showcase_rodhiflix_iptv_1795685059507.jpg',
+      coverImage: 'assets/images/optimized/rodhiflix-streaming-and-iptv-platform-ui.webp',
       imageAlt: 'Rodhiflix streaming media platform and IPTV interface',
       gallery: [
         {
-          src: 'assets/images/showcase_rodhiflix_iptv_1795685059507.jpg',
+          src: 'assets/images/optimized/rodhiflix-streaming-and-iptv-platform-ui.webp',
           alt: 'Rodhiflix and IPTV live channel grid on smart TV and tablet',
           caption: '01. Rodhiflix streaming catalog and IPTV live channel guide'
         },
         {
-          src: 'assets/images/showcase_ui_components_1795674271181.jpg',
+          src: 'assets/images/optimized/figma-ui-component-library-design-system.webp',
           alt: 'Dark-mode focus states and media UI cards',
           caption: '02. 10-foot TV remote focus states and dark-mode UI tokens'
         }
@@ -666,16 +666,16 @@
       client: 'Healthcare & Application UI Studies',
       location: 'Kathmandu, Nepal',
       role: 'UI/UX Designer',
-      coverImage: 'assets/images/showcase_bloodbank_caro_1795685059938.jpg',
+      coverImage: 'assets/images/optimized/caro-ui-and-blood-bank-dashboard-ui.webp',
       imageAlt: 'Caro UI and Blood Bank management application interfaces',
       gallery: [
         {
-          src: 'assets/images/showcase_bloodbank_caro_1795685059938.jpg',
+          src: 'assets/images/optimized/caro-ui-and-blood-bank-dashboard-ui.webp',
           alt: 'Blood Bank donor hub and Caro UI across mobile and tablet',
           caption: '01. Blood Bank donor eligibility hub and Caro mobile app views'
         },
         {
-          src: 'assets/images/showcase_ui_components_1795674271181.jpg',
+          src: 'assets/images/optimized/figma-ui-component-library-design-system.webp',
           alt: 'Form validation and status indicator system',
           caption: '02. Blood-type inventory badges and action cards'
         }
@@ -718,16 +718,16 @@
       client: 'Samrat Digital Product',
       location: 'Kathmandu, Nepal',
       role: 'UI/UX Designer',
-      coverImage: 'assets/images/project_softone_ui_1795673550877.jpg',
+      coverImage: 'assets/images/optimized/samrat-web-and-application-ui-dashboard.webp',
       imageAlt: 'Samrat UI web and application interface design',
       gallery: [
         {
-          src: 'assets/images/project_softone_ui_1795673550877.jpg',
+          src: 'assets/images/optimized/samrat-web-and-application-ui-dashboard.webp',
           alt: 'Samrat UI web and application dashboard workspace',
           caption: '01. Web dashboard hierarchy and tokenized typography scale'
         },
         {
-          src: 'assets/images/showcase_ui_components_1795674271181.jpg',
+          src: 'assets/images/optimized/figma-ui-component-library-design-system.webp',
           alt: 'Component specifications and dark UI patterns',
           caption: '02. Reusable form, table, and navigation components'
         }
@@ -770,16 +770,16 @@
       client: 'Multi-Brand Identity Archive',
       location: 'Kathmandu, Nepal',
       role: 'Graphic Designer & Brand Developer',
-      coverImage: 'assets/images/showcase_brand_identity_1795674272220.jpg',
+      coverImage: 'assets/images/optimized/brand-identity-guidelines-and-stationery.webp',
       imageAlt: 'Brand identity system, logo specimens, and stationery flatlay',
       gallery: [
         {
-          src: 'assets/images/showcase_brand_identity_1795674272220.jpg',
+          src: 'assets/images/optimized/brand-identity-guidelines-and-stationery.webp',
           alt: 'Brand guidelines monograph, business cards, and stationery',
           caption: '01. Logo typography, color systems, and print guidelines'
         },
         {
-          src: 'assets/images/project_lakhe_pulukisi_1795673551280.jpg',
+          src: 'assets/images/optimized/cultural-vector-illustration-and-brand-marks.webp',
           alt: 'Cultural vector illustration and iconography study',
           caption: '02. Custom vector illustration and heritage graphic marks'
         }
@@ -822,16 +822,16 @@
       client: 'Classictech, Innovative Desk & Brand Campaigns',
       location: 'Kathmandu, Nepal',
       role: 'Sr. Graphic Designer & Motion Producer',
-      coverImage: 'assets/images/showcase_tvc_signage_1795685060877.jpg',
+      coverImage: 'assets/images/optimized/digital-signage-and-tvc-motion-production.webp',
       imageAlt: 'Graphic design and TV commercial production workstation with signage posters',
       gallery: [
         {
-          src: 'assets/images/showcase_tvc_signage_1795685060877.jpg',
+          src: 'assets/images/optimized/digital-signage-and-tvc-motion-production.webp',
           alt: 'TVC motion timeline and framed digital signage posters',
           caption: '01. TVC After Effects timeline, digital signage, and campaign flyers'
         },
         {
-          src: 'assets/images/showcase_pulukisi_poster_1795674272443.jpg',
+          src: 'assets/images/optimized/promotional-poster-and-print-design.webp',
           alt: 'Exhibition poster and fine-art print study',
           caption: '02. Large-format print and promotional visual craft'
         }
@@ -874,16 +874,16 @@
       client: 'Dibtech Business Solutions & Freelance Clients',
       location: 'Kathmandu, Nepal',
       role: 'UI/UX Designer & WordPress Developer',
-      coverImage: 'assets/images/showcase_web_mobile_pair_1795674273289.jpg',
+      coverImage: 'assets/images/optimized/wordpress-woocommerce-responsive-web-design.webp',
       imageAlt: 'Responsive WordPress single-page and e-commerce website across laptop and smartphone',
       gallery: [
         {
-          src: 'assets/images/showcase_web_mobile_pair_1795674273289.jpg',
+          src: 'assets/images/optimized/wordpress-woocommerce-responsive-web-design.webp',
           alt: 'Responsive desktop and mobile website layout',
           caption: '01. Responsive single-page and e-commerce layout implementation'
         },
         {
-          src: 'assets/images/repo_travel_platform_1795674992715.jpg',
+          src: 'assets/images/optimized/wordpress-elementor-travel-booking-template.webp',
           alt: 'Custom WordPress and Elementor booking template',
           caption: '02. Custom Elementor sections and WooCommerce checkout customization'
         }
@@ -926,16 +926,16 @@
       client: 'Eye Wears Optical',
       location: 'Kathmandu, Nepal',
       role: 'Brand Identity & Logo Designer',
-      coverImage: 'assets/images/behance_eyewears_cover.jpg',
+      coverImage: 'assets/images/optimized/eye-wears-optical-brand-identity-logo-mockups.webp',
       imageAlt: 'Eye Wears optical brand identity logo with 15A9F1 and 0C5FA3 palette and clinic mockups',
       gallery: [
         {
-          src: 'assets/images/behance_eyewears_cover.jpg',
+          src: 'assets/images/optimized/eye-wears-optical-brand-identity-logo-mockups.webp',
           alt: 'Eye Wears primary logo mark, brand hex codes, and optometrist clipboard mockup',
           caption: '01. Primary emblem, brand color palette (#15A9F1 & #0C5FA3), and clinic uniform application'
         },
         {
-          src: 'assets/images/behance_eyewears_mod1.webp',
+          src: 'assets/images/optimized/eye-wears-optical-brand-guidelines-presentation.webp',
           alt: 'Complete Eye Wears Behance brand presentation including cards, 3D signage, and stationery',
           caption: '02. Full brand presentation: app icons, 3D interior signage, apparel, and textured print cards'
         }
@@ -982,16 +982,16 @@
       client: 'Lovely Travels',
       location: 'Kathmandu, Nepal',
       role: 'Brand Identity & Logo Designer',
-      coverImage: 'assets/images/behance_lovely_thumb_max_808.jpg',
+      coverImage: 'assets/images/optimized/lovely-travels-billboard-logo-mockup.webp',
       imageAlt: 'Lovely Travels outdoor billboard logo mockup and visual identity',
       gallery: [
         {
-          src: 'assets/images/behance_lovely_thumb_max_808.jpg',
+          src: 'assets/images/optimized/lovely-travels-billboard-logo-mockup.webp',
           alt: 'Lovely Travels logo showcased on outdoor sky billboard mockup',
           caption: '01. Outdoor billboard brand showcase'
         },
         {
-          src: 'assets/images/behance_lovely_cover.jpg',
+          src: 'assets/images/optimized/lovely-travels-visual-identity-guidelines.webp',
           alt: 'Full Lovely Travels brand identity board with palette, 3D office wall signage, and stationery pattern',
           caption: '02. Primary lockup, color palette, 3D office wall signage, and pattern assets'
         }
@@ -1038,16 +1038,16 @@
       client: 'Drinks.com.np',
       location: 'Kathmandu, Nepal',
       role: 'Brand Identity & Logo Designer',
-      coverImage: 'assets/images/behance_logo_4.jpg',
+      coverImage: 'assets/images/optimized/drinks-com-np-wine-emblem-logo-design.webp',
       imageAlt: 'Drinks.com.np logo featuring red wine glass icon and bold script wordmark',
       gallery: [
         {
-          src: 'assets/images/behance_logo_4.jpg',
+          src: 'assets/images/optimized/drinks-com-np-wine-emblem-logo-design.webp',
           alt: 'Drinks.com.np primary red wine glass emblem and black script wordmark',
           caption: '01. Primary red wine glass mark paired with custom brush script lettering'
         },
         {
-          src: 'assets/images/behance_logo_1.jpg',
+          src: 'assets/images/optimized/drinks-com-np-cocktail-emblem-logo-variant.webp',
           alt: 'Drinks.com.np secondary blue cocktail martini glass icon variant',
           caption: '02. Secondary cobalt martini glass lockup for spirits and mixology categories'
         }
@@ -1094,16 +1094,16 @@
       client: 'Bachak Studios & Kastha',
       location: 'Kathmandu, Nepal',
       role: 'Logo & Visual Identity Designer',
-      coverImage: 'assets/images/behance_logo_3.jpg',
+      coverImage: 'assets/images/optimized/bachak-studios-cultural-media-logo-design.webp',
       imageAlt: 'Bachak Studios gradient magenta-violet whirling emblem and Unwinding some Stories tagline',
       gallery: [
         {
-          src: 'assets/images/behance_logo_3.jpg',
+          src: 'assets/images/optimized/bachak-studios-cultural-media-logo-design.webp',
           alt: 'Bachak Studios gradient spiral dancer emblem with wordmark and tagline',
           caption: '01. Bachak Studios emblem — dynamic magenta-to-indigo flow representing narrative motion'
         },
         {
-          src: 'assets/images/behance_logo_5.jpg',
+          src: 'assets/images/optimized/kastha-heritage-pagoda-logo-design.webp',
           alt: 'KASTHA Nepali pagoda architectural geometric emblem',
           caption: '02. KASTHA — geometric heritage pagoda mark from the same Nepali brand study'
         }
@@ -1150,16 +1150,16 @@
       client: 'KisiMart & ShopMatix',
       location: 'Kathmandu, Nepal',
       role: 'Brand Identity & Logo Designer',
-      coverImage: 'assets/images/behance_logo_6.jpg',
+      coverImage: 'assets/images/optimized/kisimart-ecommerce-marketplace-logo-design.webp',
       imageAlt: 'KisiMart logo with twin slate-grey elephants balancing a shopping cart',
       gallery: [
         {
-          src: 'assets/images/behance_logo_6.jpg',
+          src: 'assets/images/optimized/kisimart-ecommerce-marketplace-logo-design.webp',
           alt: 'KisiMart twin elephants balancing shopping cart emblem and wordmark',
           caption: '01. KisiMart — twin elephant characters carrying a geometric retail cart'
         },
         {
-          src: 'assets/images/behance_logo_9.jpg',
+          src: 'assets/images/optimized/shopmatix-ecommerce-cart-logo-design.webp',
           alt: 'SHOPMATIX cobalt blue shopping cart logo with retail product icons',
           caption: '02. SHOPMATIX — modular e-commerce cart mark paired with commerce iconography'
         }
@@ -1206,16 +1206,16 @@
       client: 'Nibha Clothing & Rising R. B',
       location: 'Kathmandu, Nepal',
       role: 'Brand Identity & Logo Designer',
-      coverImage: 'assets/images/behance_logo_7.jpg',
+      coverImage: 'assets/images/optimized/nibha-clothing-fashion-monogram-logo-design.webp',
       imageAlt: 'Nibha Clothing white minimalist draped figure N-monogram logo on deep crimson background',
       gallery: [
         {
-          src: 'assets/images/behance_logo_7.jpg',
+          src: 'assets/images/optimized/nibha-clothing-fashion-monogram-logo-design.webp',
           alt: 'Nibha Clothing crimson and white draped silhouette monogram',
           caption: '01. Nibha Clothing — fluid draped silhouette forming a cursive N monogram on deep crimson'
         },
         {
-          src: 'assets/images/behance_logo_8.jpg',
+          src: 'assets/images/optimized/rising-rb-service-emblem-logo-design.webp',
           alt: 'Rising R. B Housemaid Service house and broom vector emblem',
           caption: '02. Rising R. B Housemaid Service — crisp geometric home-care emblem from the Behance Logo Design gallery'
         }
@@ -1262,16 +1262,16 @@
       client: 'Blood Bank Platform Study',
       location: 'Kathmandu, Nepal',
       role: 'Lead UI/UX Designer',
-      coverImage: 'assets/images/behance_blood_cover.png',
+      coverImage: 'assets/images/optimized/blood-donation-platform-ui-ux-design.webp',
       imageAlt: 'Blood Bank Donate blood, Donate life mobile application UI/UX design',
       gallery: [
         {
-          src: 'assets/images/behance_blood_cover.png',
+          src: 'assets/images/optimized/blood-donation-platform-ui-ux-design.webp',
           alt: 'Blood Bank identity emblem and mobile login interface',
           caption: '01. Blood Bank heart-and-drop brand mark and +977 Nepal mobile login flow'
         },
         {
-          src: 'assets/images/showcase_bloodbank_caro_1795685059938.jpg',
+          src: 'assets/images/optimized/caro-ui-and-blood-bank-dashboard-ui.webp',
           alt: 'Blood Bank donor eligibility and stock screens',
           caption: '02. Multi-screen donor dashboard, blood group filters, and emergency request flow'
         }
@@ -1318,11 +1318,11 @@
       client: 'Connecting Hearts Concept',
       location: 'Kathmandu, Nepal',
       role: 'Mobile UI/UX Designer',
-      coverImage: 'assets/images/behance_dating_cover.jpg',
+      coverImage: 'assets/images/optimized/connecting-hearts-dating-app-ui-ux-design.webp',
       imageAlt: 'Connecting Hearts Dating App onboarding UI mobile screens for Matches and Personality Insights',
       gallery: [
         {
-          src: 'assets/images/behance_dating_cover.jpg',
+          src: 'assets/images/optimized/connecting-hearts-dating-app-ui-ux-design.webp',
           alt: 'Matches and Personality Insights mobile onboarding screens',
           caption: '01. Onboarding carousel highlighting shared interests and personality compatibility'
         }
@@ -1369,11 +1369,11 @@
       client: 'Children & Special Needs NGO',
       location: 'Kathmandu, Nepal',
       role: 'Web UI/UX Designer',
-      coverImage: 'assets/images/behance_ngo_cover.png',
+      coverImage: 'assets/images/optimized/bringing-joy-ngo-website-ui-ux-design.webp',
       imageAlt: 'Bringing Joy to Every Child NGO website UI/UX design displayed on laptops',
       gallery: [
         {
-          src: 'assets/images/behance_ngo_cover.png',
+          src: 'assets/images/optimized/bringing-joy-ngo-website-ui-ux-design.webp',
           alt: 'NGO homepage hero and charity projects showcase sections',
           caption: '01. Inclusive care hero banner, mission statement, and Mission Smile 1k project cards'
         }
@@ -1420,16 +1420,16 @@
       client: 'Explore the World Travel Portal',
       location: 'Kathmandu, Nepal',
       role: 'Web UI/UX Designer',
-      coverImage: 'assets/images/behance_travel_cover.jpg',
+      coverImage: 'assets/images/optimized/explore-the-world-travel-website-ui-ux.webp',
       imageAlt: 'Explore the World travel website UI/UX laptop mockup with alpine lake hero',
       gallery: [
         {
-          src: 'assets/images/behance_travel_cover.jpg',
+          src: 'assets/images/optimized/explore-the-world-travel-website-ui-ux.webp',
           alt: 'Explore the World homepage hero and unified booking search bar',
           caption: '01. Alpine lake hero banner with Explore the World tag and unified search module'
         },
         {
-          src: 'assets/images/regenerated_image_1795679427475.png',
+          src: 'assets/images/optimized/bookme-world-himalayan-tour-booking-ui.webp',
           alt: 'Supporting Himalayan tour itinerary and booking layouts',
           caption: '02. Supporting itinerary and package comparison views'
         }
@@ -1476,16 +1476,16 @@
       client: 'IPTV Smart TV Platform',
       location: 'Kathmandu, Nepal',
       role: 'Sr. UI/UX Designer',
-      coverImage: 'assets/images/behance_iptv_cover.jpg',
+      coverImage: 'assets/images/optimized/iptv-smart-tv-interface-ui-design.webp',
       imageAlt: 'IPTV Interface smart TV launcher, Movies Drama/Comedy, and Nepali Channel List screens',
       gallery: [
         {
-          src: 'assets/images/behance_iptv_cover.jpg',
+          src: 'assets/images/optimized/iptv-smart-tv-interface-ui-design.webp',
           alt: 'IPTV Smart TV home dashboard, movies library, and live channel directory',
           caption: '01. Smart TV home launcher, VOD Movies rail, and live Nepali TV channel directory'
         },
         {
-          src: 'assets/images/showcase_rodhiflix_iptv_1795685059507.jpg',
+          src: 'assets/images/optimized/rodhiflix-streaming-and-iptv-platform-ui.webp',
           alt: 'Widescreen IPTV viewing experience',
           caption: '02. Multi-device living room viewing setup'
         }
@@ -1532,11 +1532,11 @@
       client: 'Live TV Mobile Streaming App',
       location: 'Kathmandu, Nepal',
       role: 'Mobile UI/UX Designer',
-      coverImage: 'assets/images/behance_livetv_cover.jpg',
+      coverImage: 'assets/images/optimized/live-tv-streaming-mobile-app-ui-ux.webp',
       imageAlt: 'Live TV Streaming mobile app UI screens showing authentication, live broadcast player, TV guide, and favorites',
       gallery: [
         {
-          src: 'assets/images/behance_livetv_cover.jpg',
+          src: 'assets/images/optimized/live-tv-streaming-mobile-app-ui-ux.webp',
           alt: 'Complete Live TV Streaming mobile screens layout',
           caption: '01. Auth flows (Login, Sign Up, Password Reset), user profile, live TV player, and Favorite Channels'
         }
@@ -1583,36 +1583,36 @@
       client: 'Electric Pagoda Bar & Cafe',
       location: 'Saatghumti, Thamel, Kathmandu',
       role: 'Graphic Designer & Social Creative Lead',
-      coverImage: 'assets/images/behance_restaurant_cover.jpg',
+      coverImage: 'assets/images/optimized/electric-pagoda-restaurant-social-media-campaign.webp',
       imageAlt: 'Electric Pagoda Bar & Cafe restaurant social media post campaign collection',
       gallery: [
         {
-          src: 'assets/images/behance_restaurant_cover.jpg',
+          src: 'assets/images/optimized/electric-pagoda-restaurant-social-media-campaign.webp',
           alt: 'Electric Pagoda Bar & Cafe social media campaign flatlay overview',
           caption: '01. Complete campaign overview — Electric Pagoda Bar & Cafe, Thamel'
         },
         {
-          src: 'assets/images/behance_restaurant_1.jpg',
+          src: 'assets/images/optimized/electric-pagoda-good-food-menu-social-post.webp',
           alt: 'Good food Good mood signature menu & cocktail social media post',
           caption: '02. "Good food, Good mood" — signature food & cocktail menu creative'
         },
         {
-          src: 'assets/images/behance_restaurant_2.jpg',
+          src: 'assets/images/optimized/electric-pagoda-lunch-hour-offer-social-post.webp',
           alt: 'Lunch hour 15% discount culinary social media creative',
           caption: '03. "Lunch hour" — 15% off March afternoon dining promotion'
         },
         {
-          src: 'assets/images/behance_restaurant_3.jpg',
+          src: 'assets/images/optimized/electric-pagoda-cocktail-happy-hour-social-post.webp',
           alt: 'Happy hour 2:00pm to 6:00pm on cocktails orange splash promo post',
           caption: '04. "Happy hour on cocktails" — 2:00pm–6:00pm citrus splash campaign'
         },
         {
-          src: 'assets/images/behance_restaurant_4.jpg',
+          src: 'assets/images/optimized/electric-pagoda-garden-ambiance-social-post.webp',
           alt: 'Keep Calm Stay Chill hexagonal outdoor garden seating creative',
           caption: '05. "KEEP CALM STAY CHILL" — hexagonal garden ambiance showcase'
         },
         {
-          src: 'assets/images/behance_restaurant_5.jpg',
+          src: 'assets/images/optimized/electric-pagoda-live-music-nights-social-post.webp',
           alt: 'Good Vibes Good Music live acoustic nights Wednesday and Friday post',
           caption: '06. "Good Vibes Good Music" — Wednesday & Friday live music lineup'
         }
@@ -1659,51 +1659,51 @@
       client: 'Cornitos & Coolberg · Skinella · Admandu · Mogu Mogu',
       location: 'Kathmandu, Nepal',
       role: 'Promotional & Advertising Graphic Designer',
-      coverImage: 'assets/images/behance_cornitos_4.jpg',
+      coverImage: 'assets/images/optimized/cornitos-coolberg-healthy-snack-drink-banner.webp',
       imageAlt: 'Promotional Campaign creatives featuring Cornitos & Coolberg, Skinella, Admandu, and Mogu Mogu',
       gallery: [
         {
-          src: 'assets/images/behance_cornitos_4.jpg',
+          src: 'assets/images/optimized/cornitos-coolberg-healthy-snack-drink-banner.webp',
           alt: 'Healthy Snack with Healthy Drink Cornitos and Coolberg cross-promotion banner',
           caption: '01. Cornitos & Coolberg — "Healthy Snack with Healthy Drink" retail banner'
         },
         {
-          src: 'assets/images/behance_cornitos_2.jpg',
+          src: 'assets/images/optimized/cornitos-flavours-of-mexico-wide-banner.webp',
           alt: 'Exploring The Flavours of Mexico wide Cornitos product lineup banner',
           caption: '02. Cornitos — "Exploring The Flavours of Mexico" range banner'
         },
         {
-          src: 'assets/images/behance_cornitos_3.jpg',
+          src: 'assets/images/optimized/cornitos-coolberg-combo-offer-1-banner.webp',
           alt: 'Combo Offer 1 featuring Coolberg 6-pack, Cornitos Nacho Crisps, and free opener',
           caption: '03. Cornitos & Coolberg — Combo Offer 1 (Rs. 1,050 bundle)'
         },
         {
-          src: 'assets/images/behance_cornitos_5.jpg',
+          src: 'assets/images/optimized/cornitos-coolberg-combo-offer-3-banner.webp',
           alt: 'Combo Offer 3 family pack bundle with free Coolberg T-shirt and opener',
           caption: '04. Cornitos & Coolberg — Combo Offer 3 family pack & merch bundle'
         },
         {
-          src: 'assets/images/behance_cornitos_1.jpg',
+          src: 'assets/images/optimized/cornitos-pop-n-crunch-discount-promo.webp',
           alt: 'Price Down up to 25% off Cornitos Pop n Crunch super seeds and party mix',
           caption: '05. Cornitos Pop n Crunch — "PRICE DOWN! upto 25%" discount post'
         },
         {
-          src: 'assets/images/behance_skinella_1.jpg',
+          src: 'assets/images/optimized/skinella-feed-your-skin-product-banner.webp',
           alt: 'Skinella Feed Your Skin wide e-commerce hero banner with fresh superfruits',
           caption: '06. Skinella — "Feed Your Skin" product & superfruit hero banner'
         },
         {
-          src: 'assets/images/behance_bikesale_1.jpg',
+          src: 'assets/images/optimized/admandu-motorcycle-sale-social-media-ad.webp',
           alt: 'Need a Bike? Admandu motorcycle classifieds social media creative',
           caption: '07. Admandu — "Need a Bike?" two-wheeler classifieds promo post'
         },
         {
-          src: 'assets/images/behance_bikesale_2.jpg',
+          src: 'assets/images/optimized/admandu-car-sale-social-media-ad.webp',
           alt: 'Need a car? Admandu automotive classifieds social media creative',
           caption: '08. Admandu — "Need a car?" companion four-wheeler promo post'
         },
         {
-          src: 'assets/images/behance_mogumogu_1.jpg',
+          src: 'assets/images/optimized/mogu-mogu-11-flavour-product-banner.webp',
           alt: 'Mogu Mogu You Gotta Chew 11-flavour wide product banner with water splashes',
           caption: '09. Mogu Mogu — 11-flavour retail lineup product banner'
         }
@@ -1740,6 +1740,461 @@
       }
     }
   ];
+
+  /* ========================================================================
+     SEO Metadata & Responsive Image Dimensions
+     ======================================================================== */
+
+  var DEFAULT_SEO = {
+    title: 'Ragim Maskey | UI/UX & Graphic Designer in Nepal',
+    description:
+      'Ragim Maskey is a UI/UX and Graphic Designer in Kathmandu, Nepal, specializing in digital product design, mobile applications, websites, branding and creative visual experiences.',
+    keywords:
+      'UI/UX Designer in Nepal, UI/UX Designer in Kathmandu, Graphic Designer in Nepal, Product Designer Nepal, Mobile App UI Designer, Website UI Designer, Freelance Graphic Designer Nepal, Digital Product Designer',
+    image: 'assets/og-social-card.jpg',
+    imageAlt: 'Ragim Maskey — UI/UX & Graphic Designer portfolio preview'
+  };
+
+  var SHOWCASE_TABS_SEO = {
+    all: DEFAULT_SEO,
+    'uiux-app': {
+      title: 'UI/UX & Application Design | Ragim Maskey — UI/UX Designer in Nepal',
+      description:
+        'Explore mobile application UI, POS systems, smart TV IPTV interfaces, and responsive website UI/UX projects designed by Ragim Maskey in Kathmandu, Nepal.',
+      keywords:
+        'UI/UX Designer in Nepal, Mobile App UI Designer, POS System UI Design, Website UI Designer, Digital Product Designer Kathmandu',
+      image: 'assets/images/optimized/blood-donation-platform-ui-ux-design.webp',
+      imageAlt: 'UI/UX and Mobile Application Design portfolio by Ragim Maskey'
+    },
+    'branding-logo': {
+      title: 'Brand Identity & Logo Design | Ragim Maskey — Graphic Designer in Nepal',
+      description:
+        'Logo systems, brand guidelines, mockups, and visual identities created by Ragim Maskey for optical, travel, e-commerce, and cultural brands in Nepal.',
+      keywords:
+        'Brand Identity Design Nepal, Logo Designer Kathmandu, Graphic Designer in Nepal, Freelance Graphic Designer Nepal',
+      image: 'assets/images/optimized/eye-wears-optical-brand-identity-logo-mockups.webp',
+      imageAlt: 'Brand Identity and Logo Design portfolio by Ragim Maskey'
+    },
+    'graphic-advertising': {
+      title: 'Graphic Design & Advertising | Ragim Maskey — Kathmandu, Nepal',
+      description:
+        'Hospitality social media campaigns, digital signage, promotional banners, and TVC motion graphics produced by Ragim Maskey in Kathmandu, Nepal.',
+      keywords:
+        'Graphic Designer in Nepal, Advertising Campaign Design, Social Media Post Design Nepal, Digital Signage Design Kathmandu',
+      image: 'assets/images/optimized/electric-pagoda-restaurant-social-media-campaign.webp',
+      imageAlt: 'Graphic Design and Advertising portfolio by Ragim Maskey'
+    }
+  };
+
+  var CASE_STUDY_SEO = {
+    'barber-pos-application': {
+      title: 'Barber Web Ordering & POS UI | POS System UI/UX Design — Ragim Maskey',
+      description:
+        'POS system UI/UX design for a barber shop web ordering, stylist queue, and rapid tablet checkout workflow crafted in Figma by Ragim Maskey in Kathmandu, Nepal.',
+      keywords: 'POS System UI/UX Design, Barber POS UI, Product Designer Nepal, Figma UI Design'
+    },
+    'android-pos-system': {
+      title: 'Android POS System UI/UX Design | Mobile Application UI — Ragim Maskey',
+      description:
+        'Complete Android POS system UI/UX revamp streamlining retail and hospitality navigation hierarchy, 48dp touch targets, and real-time billing in Kathmandu, Nepal.',
+      keywords: 'POS System UI/UX Design, Android POS UI, Mobile App UI Designer Nepal'
+    },
+    'cocacola-nepal-mobile': {
+      title: 'Coca-Cola Nepal Microsite & Mobile Application UI Design — Ragim Maskey',
+      description:
+        'Mobile application UI design and loyalty campaign microsite UX for Coca-Cola Nepal featuring QR bottle scan flows and Kathmandu partner store discovery.',
+      keywords: 'Mobile Application UI Design, Microsite UI/UX Nepal, UI/UX Designer in Kathmandu'
+    },
+    'travel-tour-booking': {
+      title: 'Booking Platform UI/UX | BookMe World & Travel Website Design — Ragim Maskey',
+      description:
+        'Travel booking platform UI/UX and responsive WordPress Elementor design featuring Himalayan itinerary comparison and multi-device reservation flows.',
+      keywords: 'Booking Platform UI/UX, Travel Website UI Designer, WordPress Design Nepal'
+    },
+    'rodhiflix-iptv-platform': {
+      title: 'Rodhiflix Streaming & IPTV Platform UI/UX Design — Ragim Maskey',
+      description:
+        'Streaming media and smart TV IPTV application UI/UX design engineered with 10-foot focus states, EPG channel guides, and companion mobile screens.',
+      keywords: 'IPTV UI/UX Design, Streaming Mobile App UI Designer, Digital Product Designer Nepal'
+    },
+    'caro-blood-bank-ui': {
+      title: 'Caro UI & Blood Bank Mobile Application UI Design — Ragim Maskey',
+      description:
+        'Healthcare mobile and tablet UI/UX case study simplifying blood donation coordination, urgent donor lookup, and appointment scheduling.',
+      keywords: 'Mobile Application UI Design, Healthcare UI/UX Nepal, Product Designer Nepal'
+    },
+    'samrat-web-ui': {
+      title: 'Samrat UI — Website & Application Dashboard Design — Ragim Maskey',
+      description:
+        'Cohesive website and application interface system crafted in Figma with responsive 12-column dashboards and tokenized UI components.',
+      keywords: 'Website UI Designer, Dashboard UI/UX Design Nepal, Figma Design System'
+    },
+    'branding-logo-identity': {
+      title: 'Brand Identity & Logo Design Systems Portfolio — Ragim Maskey',
+      description:
+        'Brand identity and logo design portfolio showcasing scalable vector logotypes, cultural illustrations, print collateral, and guidelines crafted in Nepal.',
+      keywords: 'Brand Identity and Logo Design, Graphic Designer in Nepal, Logo Designer Kathmandu'
+    },
+    'graphic-tvc-production': {
+      title: 'Graphic Design, Digital Signage & TVC Advertising — Ragim Maskey',
+      description:
+        'Graphic design and advertising case study spanning retail digital signage, broadcast TV commercials (TVCs), and After Effects motion graphics in Nepal.',
+      keywords: 'Graphic Design and Advertising, Digital Signage Nepal, Motion Graphics Kathmandu'
+    },
+    'wordpress-web-development': {
+      title: 'Website Design Portfolio | WordPress & WooCommerce UI — Ragim Maskey',
+      description:
+        'Responsive website design portfolio built with Figma, WordPress, Elementor, and WooCommerce for businesses in Kathmandu, Nepal.',
+      keywords: 'Website Design Portfolio, Website UI Designer Nepal, WordPress Elementor Designer'
+    },
+    'eyewears-optical-identity': {
+      title: 'Eye Wears Optical — Brand Identity & Logo Design — Ragim Maskey',
+      description:
+        'Complete optical brand identity and logo mockups for Eye Wears in Kathmandu featuring a dual-tone skyline emblem, signage, apparel, and print stationery.',
+      keywords: 'Brand Identity and Logo Design, Optical Logo Design Nepal, Freelance Graphic Designer Nepal'
+    },
+    'lovely-travels-identity': {
+      title: 'Lovely Travels — Brand Identity, Logo & Billboard Mockups — Ragim Maskey',
+      description:
+        'Visual identity and logo design for Lovely Travels combining aviation and horizon symbolism across outdoor billboards, 3D wall signage, and stationery.',
+      keywords: 'Brand Identity and Logo Design, Travel Logo Designer Nepal, Graphic Designer in Kathmandu'
+    },
+    'drinks-brand-logo': {
+      title: 'Drinks.com.np — Custom Script Beverage Logo Design — Ragim Maskey',
+      description:
+        'Custom brush script wordmark and dual beverage glass emblem logo design crafted for Drinks.com.np in Kathmandu, Nepal.',
+      keywords: 'Logo Design Nepal, Beverage Brand Logo, Graphic Designer in Nepal'
+    },
+    'bachak-studios-logo': {
+      title: 'Bachak Studios & Kastha — Cultural Brand Identity & Logo — Ragim Maskey',
+      description:
+        'Cultural media brand identity and geometric heritage logo marks designed for Bachak Studios and Kastha in Kathmandu, Nepal.',
+      keywords: 'Brand Identity and Logo Design, Cultural Logo Design Nepal, Graphic Designer in Nepal'
+    },
+    'kisimart-brand-logo': {
+      title: 'KisiMart & ShopMatix — E-Commerce Brand & Logo Design — Ragim Maskey',
+      description:
+        'E-commerce marketplace mascot logo design for KisiMart and modular retail cart emblem for ShopMatix by Kathmandu designer Ragim Maskey.',
+      keywords: 'E-Commerce Logo Design, Brand Identity Nepal, Graphic Designer in Kathmandu'
+    },
+    'nibha-clothing-logo': {
+      title: 'Nibha Clothing — Fashion Apparel Brand Logo Design — Ragim Maskey',
+      description:
+        'Minimalist draped silhouette N-monogram fashion apparel logo and brand identity designed by Ragim Maskey in Nepal.',
+      keywords: 'Fashion Logo Design, Brand Identity and Logo Design, Graphic Designer in Nepal'
+    },
+    'blood-donation-platform-uiux': {
+      title: 'Blood Donation Platform — Mobile Application UI/UX Design — Ragim Maskey',
+      description:
+        'Saving Lives with Design: mobile application UI/UX case study for a Nepal blood bank platform with +977 onboarding and rapid donor matching.',
+      keywords: 'Mobile Application UI Design, Blood Donation App UI/UX, UI/UX Designer in Nepal'
+    },
+    'connecting-hearts-dating-ui': {
+      title: 'Connecting Hearts — Mobile Dating App UI/UX Design — Ragim Maskey',
+      description:
+        'Mobile application UI/UX design for Connecting Hearts featuring personality-first onboarding, custom vector illustrations, and accessible iOS UI flows.',
+      keywords: 'Mobile Application UI Design, Dating App UI/UX, Mobile App UI Designer Nepal'
+    },
+    'ngo-website-uiux': {
+      title: 'Bringing Joy to Every Child — NGO Website Design UI/UX — Ragim Maskey',
+      description:
+        'Compassionate NGO website UI/UX design highlighting inclusive special-needs care, charity impact cards, and donor transparency.',
+      keywords: 'Website Design Portfolio, NGO Website UI/UX, Website UI Designer Nepal'
+    },
+    'explore-world-travel-ui': {
+      title: 'Explore the World — Travel Booking Platform UI/UX Design — Ragim Maskey',
+      description:
+        'Booking platform UI/UX and website design uniting alpine destination storytelling with a multi-tab Tours, Hotels, Packages, and Rental search engine.',
+      keywords: 'Booking Platform UI/UX, Travel Website Design Portfolio, UI/UX Designer in Nepal'
+    },
+    'iptv-ui-design-behance': {
+      title: 'IPTV Smart TV Interface — Application UI/UX Design — Ragim Maskey',
+      description:
+        '10-foot Smart TV IPTV application UI/UX design featuring D-pad navigation, VOD movie rails, and live Nepali broadcast channel directories.',
+      keywords: 'IPTV UI Design, Smart TV App UI/UX, UI/UX Designer in Kathmandu'
+    },
+    'live-tv-streaming-uiux': {
+      title: 'Live TV Streaming — Mobile Application UI/UX Design — Ragim Maskey',
+      description:
+        'End-to-end mobile streaming app UI/UX design covering login/OTP onboarding, live TV player, EPG schedule guide, and favorite channels.',
+      keywords: 'Mobile Application UI Design, Live TV Streaming App UI/UX, Mobile App UI Designer'
+    },
+    'restaurant-social-media-posts': {
+      title: 'Electric Pagoda — Hospitality Social Media & Advertising Design — Ragim Maskey',
+      description:
+        'Graphic design and advertising campaign for Electric Pagoda Bar & Cafe in Thamel, Kathmandu covering dining, happy hour, garden ambiance, and live music.',
+      keywords: 'Graphic Design and Advertising, Restaurant Social Media Design Nepal, Kathmandu'
+    },
+    'promotional-campaign': {
+      title: 'Multi-Brand Promotional Campaign — Graphic Design & Advertising — Ragim Maskey',
+      description:
+        'Graphic design and advertising banners for Cornitos & Coolberg, Skinella, Admandu, and Mogu Mogu crafted for digital and social media campaigns in Nepal.',
+      keywords: 'Graphic Design and Advertising, Promotional Banner Design Nepal, Freelance Graphic Designer Nepal'
+    }
+  };
+
+  var IMAGE_META = {
+    'assets/images/optimized/admandu-car-sale-social-media-ad.webp': { w: 800, h: 800, has640: true },
+    'assets/images/optimized/admandu-motorcycle-sale-social-media-ad.webp': { w: 800, h: 800, has640: true },
+    'assets/images/optimized/android-pos-system-mobile-ui-ux-design.webp': { w: 1200, h: 896, has640: true },
+    'assets/images/optimized/bachak-studios-cultural-media-logo-design.webp': { w: 600, h: 600, has640: false },
+    'assets/images/optimized/barber-web-ordering-and-pos-ui-design.webp': { w: 1376, h: 768, has640: true },
+    'assets/images/optimized/blood-donation-platform-ui-ux-design.webp': { w: 808, h: 632, has640: true },
+    'assets/images/optimized/bookme-world-himalayan-tour-booking-ui.webp': { w: 1400, h: 788, has640: true },
+    'assets/images/optimized/brand-identity-guidelines-and-stationery.webp': { w: 1376, h: 768, has640: true },
+    'assets/images/optimized/bringing-joy-ngo-website-ui-ux-design.webp': { w: 808, h: 632, has640: true },
+    'assets/images/optimized/caro-ui-and-blood-bank-dashboard-ui.webp': { w: 1200, h: 896, has640: true },
+    'assets/images/optimized/coca-cola-nepal-microsite-mobile-ui-ux.webp': { w: 1200, h: 896, has640: true },
+    'assets/images/optimized/connecting-hearts-dating-app-ui-ux-design.webp': { w: 808, h: 632, has640: true },
+    'assets/images/optimized/cornitos-coolberg-combo-offer-1-banner.webp': { w: 800, h: 800, has640: true },
+    'assets/images/optimized/cornitos-coolberg-combo-offer-3-banner.webp': { w: 800, h: 800, has640: true },
+    'assets/images/optimized/cornitos-coolberg-healthy-snack-drink-banner.webp': { w: 1200, h: 715, has640: true },
+    'assets/images/optimized/cornitos-flavours-of-mexico-wide-banner.webp': { w: 1200, h: 375, has640: true },
+    'assets/images/optimized/cornitos-pop-n-crunch-discount-promo.webp': { w: 800, h: 800, has640: true },
+    'assets/images/optimized/cultural-vector-illustration-and-brand-marks.webp': { w: 1200, h: 896, has640: true },
+    'assets/images/optimized/digital-signage-and-tvc-motion-production.webp': { w: 1376, h: 768, has640: true },
+    'assets/images/optimized/drinks-com-np-cocktail-emblem-logo-variant.webp': { w: 600, h: 600, has640: false },
+    'assets/images/optimized/drinks-com-np-wine-emblem-logo-design.webp': { w: 600, h: 600, has640: false },
+    'assets/images/optimized/electric-pagoda-cocktail-happy-hour-social-post.webp': { w: 800, h: 800, has640: true },
+    'assets/images/optimized/electric-pagoda-garden-ambiance-social-post.webp': { w: 800, h: 800, has640: true },
+    'assets/images/optimized/electric-pagoda-good-food-menu-social-post.webp': { w: 800, h: 800, has640: true },
+    'assets/images/optimized/electric-pagoda-live-music-nights-social-post.webp': { w: 800, h: 800, has640: true },
+    'assets/images/optimized/electric-pagoda-lunch-hour-offer-social-post.webp': { w: 800, h: 800, has640: true },
+    'assets/images/optimized/electric-pagoda-restaurant-social-media-campaign.webp': { w: 808, h: 632, has640: true },
+    'assets/images/optimized/explore-the-world-travel-website-ui-ux.webp': { w: 808, h: 632, has640: true },
+    'assets/images/optimized/eye-wears-optical-brand-guidelines-presentation.webp': { w: 1080, h: 3000, has640: true },
+    'assets/images/optimized/eye-wears-optical-brand-identity-logo-mockups.webp': { w: 808, h: 632, has640: true },
+    'assets/images/optimized/figma-ui-component-library-design-system.webp': { w: 1376, h: 768, has640: true },
+    'assets/images/optimized/iptv-smart-tv-interface-ui-design.webp': { w: 808, h: 632, has640: true },
+    'assets/images/optimized/kastha-heritage-pagoda-logo-design.webp': { w: 320, h: 320, has640: false },
+    'assets/images/optimized/kisimart-ecommerce-marketplace-logo-design.webp': { w: 600, h: 600, has640: false },
+    'assets/images/optimized/live-tv-streaming-mobile-app-ui-ux.webp': { w: 808, h: 632, has640: true },
+    'assets/images/optimized/lovely-travels-billboard-logo-mockup.webp': { w: 687, h: 538, has640: false },
+    'assets/images/optimized/lovely-travels-visual-identity-guidelines.webp': { w: 1080, h: 1920, has640: true },
+    'assets/images/optimized/mogu-mogu-11-flavour-product-banner.webp': { w: 1200, h: 375, has640: true },
+    'assets/images/optimized/nibha-clothing-fashion-monogram-logo-design.webp': { w: 600, h: 600, has640: false },
+    'assets/images/optimized/promotional-poster-and-print-design.webp': { w: 1200, h: 896, has640: true },
+    'assets/images/optimized/ragim-maskey-designer-avatar.webp': { w: 320, h: 480, has640: false },
+    'assets/images/optimized/ragim-maskey-ui-ux-graphic-designer-portrait.webp': { w: 1086, h: 1448, has640: true },
+    'assets/images/optimized/rising-rb-service-emblem-logo-design.webp': { w: 600, h: 848, has640: false },
+    'assets/images/optimized/rodhiflix-streaming-and-iptv-platform-ui.webp': { w: 1376, h: 768, has640: true },
+    'assets/images/optimized/samrat-web-and-application-ui-dashboard.webp': { w: 1376, h: 768, has640: true },
+    'assets/images/optimized/shopmatix-ecommerce-cart-logo-design.webp': { w: 600, h: 848, has640: false },
+    'assets/images/optimized/skinella-feed-your-skin-product-banner.webp': { w: 1200, h: 375, has640: true },
+    'assets/images/optimized/wordpress-elementor-travel-booking-template.webp': { w: 1376, h: 768, has640: true },
+    'assets/images/optimized/wordpress-woocommerce-responsive-web-design.webp': { w: 1200, h: 896, has640: true }
+  };
+
+  function getImageSrcset(src) {
+    var meta = IMAGE_META[src];
+    if (!meta || !meta.has640) return '';
+    return src.replace(/\.webp$/, '-640w.webp') + ' 640w, ' + src + ' ' + meta.w + 'w';
+  }
+
+  function buildImgAttrs(src, sizesAttr, loadingMode) {
+    var meta = IMAGE_META[src];
+    var attrs = '';
+    var srcset = getImageSrcset(src);
+    if (srcset) {
+      attrs += ' srcset="' + escapeHtml(srcset) + '"';
+      if (sizesAttr) {
+        attrs += ' sizes="' + escapeHtml(sizesAttr) + '"';
+      }
+    }
+    if (meta) {
+      attrs += ' width="' + meta.w + '" height="' + meta.h + '"';
+    }
+    attrs += ' loading="' + (loadingMode || 'lazy') + '" decoding="async"';
+    return attrs;
+  }
+
+  function applyImgMetaToElement(imgEl, src, sizesAttr) {
+    if (!imgEl) return;
+    var meta = IMAGE_META[src];
+    var srcset = getImageSrcset(src);
+    if (srcset) {
+      imgEl.setAttribute('srcset', srcset);
+      if (sizesAttr) {
+        imgEl.setAttribute('sizes', sizesAttr);
+      } else {
+        imgEl.removeAttribute('sizes');
+      }
+    } else {
+      imgEl.removeAttribute('srcset');
+      imgEl.removeAttribute('sizes');
+    }
+    if (meta) {
+      imgEl.setAttribute('width', String(meta.w));
+      imgEl.setAttribute('height', String(meta.h));
+    } else {
+      imgEl.removeAttribute('width');
+      imgEl.removeAttribute('height');
+    }
+    imgEl.setAttribute('decoding', 'async');
+  }
+
+  function getSiteBaseUrl() {
+    if (window.location && /^https?:$/.test(window.location.protocol)) {
+      return window.location.origin + window.location.pathname;
+    }
+    return 'https://ragimmaskey.vercel.app/';
+  }
+
+  function getSiteOrigin() {
+    if (window.location && /^https?:$/.test(window.location.protocol)) {
+      return window.location.origin;
+    }
+    return 'https://ragimmaskey.vercel.app';
+  }
+
+  function setMetaContent(selector, value) {
+    var el = document.querySelector(selector);
+    if (el && value) el.setAttribute('content', value);
+  }
+
+  function updateDynamicProjectSchema(study, canonicalUrl, imageUrl) {
+    var existing = document.getElementById('dynamic-project-schema');
+    if (!study) {
+      if (existing && existing.parentNode) existing.parentNode.removeChild(existing);
+      return;
+    }
+
+    var baseUrl = getSiteBaseUrl();
+    var schemaObj = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            {
+              '@type': 'ListItem',
+              position: 1,
+              name: 'Home',
+              item: baseUrl
+            },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: 'Selected Works',
+              item: baseUrl + '#showcase'
+            },
+            {
+              '@type': 'ListItem',
+              position: 3,
+              name: study.title,
+              item: canonicalUrl
+            }
+          ]
+        },
+        {
+          '@type': 'CreativeWork',
+          name: study.title,
+          headline: study.subtitle,
+          description: study.summary,
+          url: canonicalUrl,
+          image: imageUrl,
+          inLanguage: 'en',
+          keywords: study.disciplines.join(', '),
+          author: {
+            '@type': 'Person',
+            name: 'Ragim Maskey',
+            url: baseUrl
+          },
+          creator: {
+            '@type': 'Person',
+            name: 'Ragim Maskey',
+            url: baseUrl
+          },
+          contentLocation: {
+            '@type': 'Place',
+            name: study.location
+          }
+        }
+      ]
+    };
+
+    if (!existing) {
+      existing = document.createElement('script');
+      existing.id = 'dynamic-project-schema';
+      existing.type = 'application/ld+json';
+      document.head.appendChild(existing);
+    }
+    existing.textContent = JSON.stringify(schemaObj);
+  }
+
+  function syncUrlQuery(mode) {
+    if (!window.history || !window.history.pushState) return;
+    var basePath = window.location.pathname || '/';
+    var nextSearch = '';
+    if (state.selectedStudyId) {
+      nextSearch = '?project=' + encodeURIComponent(state.selectedStudyId);
+    } else if (state.activeTab && state.activeTab !== 'all') {
+      nextSearch = '?category=' + encodeURIComponent(state.activeTab);
+    }
+    var targetUrl = basePath + nextSearch + (window.location.hash && !nextSearch ? window.location.hash : '');
+    var currentUrl = window.location.pathname + window.location.search + window.location.hash;
+    if (targetUrl === currentUrl) return;
+    if (mode === 'push') {
+      window.history.pushState({ activeTab: state.activeTab, selectedStudyId: state.selectedStudyId }, '', targetUrl);
+    } else if (mode === 'replace') {
+      window.history.replaceState({ activeTab: state.activeTab, selectedStudyId: state.selectedStudyId }, '', targetUrl);
+    }
+  }
+
+  function syncSeoMetadata() {
+    var baseUrl = getSiteBaseUrl();
+    var origin = getSiteOrigin();
+    var study = getSelectedStudy();
+    var seo = DEFAULT_SEO;
+    var canonicalUrl = baseUrl;
+    var ogImageRel = DEFAULT_SEO.image;
+    var ogImageAlt = DEFAULT_SEO.imageAlt;
+
+    if (study) {
+      var custom = CASE_STUDY_SEO[study.id];
+      seo = {
+        title: (custom && custom.title) || study.title + ' | Ragim Maskey Portfolio',
+        description: (custom && custom.description) || study.summary,
+        keywords: (custom && custom.keywords) || DEFAULT_SEO.keywords
+      };
+      canonicalUrl = baseUrl + '?project=' + encodeURIComponent(study.id);
+      ogImageRel = study.coverImage || DEFAULT_SEO.image;
+      ogImageAlt = study.imageAlt || study.title;
+    } else if (state.activeTab && SHOWCASE_TABS_SEO[state.activeTab]) {
+      seo = SHOWCASE_TABS_SEO[state.activeTab];
+      canonicalUrl =
+        state.activeTab === 'all'
+          ? baseUrl
+          : baseUrl + '?category=' + encodeURIComponent(state.activeTab);
+      ogImageRel = seo.image || DEFAULT_SEO.image;
+      ogImageAlt = seo.imageAlt || DEFAULT_SEO.imageAlt;
+    }
+
+    var absoluteOgImage = /^https?:\/\//i.test(ogImageRel)
+      ? ogImageRel
+      : origin + '/' + ogImageRel.replace(/^\//, '');
+
+    document.title = seo.title;
+    setMetaContent('meta[name="description"]', seo.description);
+    setMetaContent('meta[name="keywords"]', seo.keywords);
+
+    var canonicalEl = document.getElementById('canonical-link') || document.querySelector('link[rel="canonical"]');
+    if (canonicalEl) canonicalEl.setAttribute('href', canonicalUrl);
+
+    setMetaContent('meta[property="og:title"]', seo.title);
+    setMetaContent('meta[property="og:description"]', seo.description);
+    setMetaContent('meta[property="og:url"]', canonicalUrl);
+    setMetaContent('meta[property="og:image"]', absoluteOgImage);
+    setMetaContent('meta[property="og:image:secure_url"]', absoluteOgImage);
+    setMetaContent('meta[property="og:image:alt"]', ogImageAlt);
+
+    setMetaContent('meta[name="twitter:title"]', seo.title);
+    setMetaContent('meta[name="twitter:description"]', seo.description);
+    setMetaContent('meta[name="twitter:image"]', absoluteOgImage);
+    setMetaContent('meta[name="twitter:image:alt"]', ogImageAlt);
+
+    updateDynamicProjectSchema(study, canonicalUrl, absoluteOgImage);
+  }
 
   /* ========================================================================
      Resilient Image Helper
@@ -1973,6 +2428,9 @@
           '</div>';
       }
 
+      var imgSizes = '(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 420px';
+      var cardImgAttrs = buildImgAttrs(currentImage, imgSizes, 'lazy');
+
       html +=
         '<article role="listitem" class="showcase-card">' +
         '<div>' +
@@ -1988,9 +2446,11 @@
         ' in fullscreen">' +
         '<img src="' +
         escapeHtml(currentImage) +
-        '" alt="' +
+        '"' +
+        cardImgAttrs +
+        ' alt="' +
         escapeHtml(currentAlt) +
-        '" referrerpolicy="no-referrer" class="card-img' +
+        '" class="card-img' +
         (currentFit === 'contain' ? ' is-contain' : '') +
         '" data-resilient-img data-fallback-title="' +
         escapeHtml(item.title) +
@@ -2040,18 +2500,28 @@
         (hasMultiPhoto ? 'Multi-Photo View' : 'Preview') +
         '</span>' +
         '</button>' +
-        '<button type="button" class="card-case-study-btn" data-open-study="' +
+        '<a href="?project=' +
+        escapeHtml(item.linkedCaseStudyId) +
+        '" class="card-case-study-btn" data-open-study="' +
         escapeHtml(item.linkedCaseStudyId) +
         '">' +
         '<span>Case Study</span>' +
         '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>' +
-        '</button>' +
+        '</a>' +
         '</div>' +
         '</article>';
     }
 
     showcaseGrid.innerHTML = html;
     showcaseGrid.querySelectorAll('[data-resilient-img]').forEach(attachResilientFallback);
+  }
+
+  function syncShowcaseTabButtons() {
+    showcaseTabButtons.forEach(function (other) {
+      var active = other.getAttribute('data-showcase-tab') === state.activeTab;
+      other.classList.toggle('is-active', active);
+      other.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
   }
 
   showcaseTabButtons.forEach(function (btn) {
@@ -2063,13 +2533,10 @@
       syncBodyOverflow();
       if (lightboxEl) lightboxEl.hidden = true;
 
-      showcaseTabButtons.forEach(function (other) {
-        var active = other === btn;
-        other.classList.toggle('is-active', active);
-        other.setAttribute('aria-selected', active ? 'true' : 'false');
-      });
-
+      syncShowcaseTabButtons();
       renderShowcaseGrid();
+      syncUrlQuery('push');
+      syncSeoMetadata();
     });
   });
 
@@ -2114,6 +2581,7 @@
 
       var studyBtn = target.closest('[data-open-study]');
       if (studyBtn) {
+        if (studyBtn.tagName === 'A') e.preventDefault();
         var studyId = studyBtn.getAttribute('data-open-study');
         if (studyId) openDrawer(studyId);
       }
@@ -2173,6 +2641,8 @@
     if (lbImgEl) {
       lbImgEl.src = ctx.slide.src;
       lbImgEl.alt = ctx.slide.alt;
+      applyImgMetaToElement(lbImgEl, ctx.slide.src, '90vw');
+      lbImgEl.removeAttribute('referrerpolicy');
     }
 
     var isMulti = ctx.gallery.length > 1;
@@ -2200,9 +2670,11 @@
             '">' +
             '<img src="' +
             escapeHtml(slide.src) +
-            '" alt="' +
+            '"' +
+            buildImgAttrs(slide.src, '56px', 'lazy') +
+            ' alt="' +
             escapeHtml(slide.alt) +
-            '" referrerpolicy="no-referrer" class="lightbox-thumb-img" />' +
+            '" class="lightbox-thumb-img" />' +
             '</button>';
         }
         lbThumbsEl.innerHTML = thumbsHtml;
@@ -2465,7 +2937,7 @@
         '<div>' +
         '<a href="' +
         escapeHtml(study.externalLink.href) +
-        '" target="_blank" rel="noreferrer" class="external-study-link">' +
+        '" target="_blank" rel="noopener noreferrer" class="external-study-link">' +
         '<span>' +
         escapeHtml(study.externalLink.label) +
         '</span>' +
@@ -2514,6 +2986,8 @@
     if (drawerMainImg) {
       drawerMainImg.src = frame.src;
       drawerMainImg.alt = frame.alt;
+      applyImgMetaToElement(drawerMainImg, frame.src, '(max-width: 767px) 100vw, 704px');
+      drawerMainImg.removeAttribute('referrerpolicy');
     }
 
     if (drawerThumbsEl) {
@@ -2538,9 +3012,11 @@
             '">' +
             '<img src="' +
             escapeHtml(item.src) +
-            '" alt="' +
+            '"' +
+            buildImgAttrs(item.src, '80px', 'lazy') +
+            ' alt="' +
             escapeHtml(item.alt) +
-            '" referrerpolicy="no-referrer" class="drawer-thumb-img" />' +
+            '" class="drawer-thumb-img" />' +
             '</button>';
         }
         drawerThumbsEl.innerHTML = thumbsHtml;
@@ -2558,17 +3034,25 @@
     renderDrawerTabContent(study);
   }
 
-  function openDrawer(studyId) {
+  function openDrawer(studyId, skipUrlPush) {
     state.selectedStudyId = studyId;
     state.drawerTab = 'overview';
     state.drawerFrameIndex = 0;
     renderDrawer();
+    if (!skipUrlPush) {
+      syncUrlQuery('push');
+    }
+    syncSeoMetadata();
     if (drawerScrollBody) drawerScrollBody.scrollTop = 0;
   }
 
-  function closeDrawer() {
+  function closeDrawer(skipUrlPush) {
     state.selectedStudyId = null;
     renderDrawer();
+    if (!skipUrlPush) {
+      syncUrlQuery('push');
+    }
+    syncSeoMetadata();
   }
 
   function stepDrawerStudy(direction) {
@@ -2591,8 +3075,8 @@
     openDrawer(CASE_STUDIES[nextIdx].id);
   }
 
-  if (drawerBackdrop) drawerBackdrop.addEventListener('click', closeDrawer);
-  if (drawerCloseBtn) drawerCloseBtn.addEventListener('click', closeDrawer);
+  if (drawerBackdrop) drawerBackdrop.addEventListener('click', function () { closeDrawer(); });
+  if (drawerCloseBtn) drawerCloseBtn.addEventListener('click', function () { closeDrawer(); });
 
   if (drawerThumbsEl) {
     drawerThumbsEl.addEventListener('click', function (e) {
@@ -2860,8 +3344,45 @@
   });
 
   /* ========================================================================
-     Initial Render
+     URL Routing Sync & Initial Render
      ======================================================================== */
 
-  renderShowcaseGrid();
+  function applyStateFromUrl() {
+    var params = new URLSearchParams(window.location.search || '');
+    var categoryParam = params.get('category');
+    var projectParam = params.get('project');
+
+    if (categoryParam && SHOWCASE_TABS_SEO[categoryParam]) {
+      state.activeTab = categoryParam;
+    } else {
+      state.activeTab = 'all';
+    }
+
+    syncShowcaseTabButtons();
+    renderShowcaseGrid();
+
+    if (projectParam) {
+      var found = false;
+      for (var i = 0; i < CASE_STUDIES.length; i++) {
+        if (CASE_STUDIES[i].id === projectParam) {
+          found = true;
+          break;
+        }
+      }
+      if (found) {
+        openDrawer(projectParam, true);
+        return;
+      }
+    }
+
+    if (state.selectedStudyId) {
+      closeDrawer(true);
+    } else {
+      syncSeoMetadata();
+    }
+  }
+
+  window.addEventListener('popstate', applyStateFromUrl);
+
+  applyStateFromUrl();
 })();

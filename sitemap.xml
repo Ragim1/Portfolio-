@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  sitemap.xml for Ragim Maskey Portfolio
+  CONFIGURATION NOTE: Replace https://ragimmaskey.vercel.app with your live
+  production domain before submitting to Google Search Console.
+-->
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/ragim-maskey-ui-ux-graphic-designer-portrait.webp</image:loc>
+      <image:title>Ragim Maskey — UI/UX &amp; Graphic Designer in Nepal</image:title>
+      <image:caption>Studio portrait of Ragim Maskey, UI/UX and Graphic Designer in Kathmandu, Nepal</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/blood-donation-platform-ui-ux-design.webp</image:loc>
+      <image:title>Saving Lives with Design — Blood Donation Platform UI/UX</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/connecting-hearts-dating-app-ui-ux-design.webp</image:loc>
+      <image:title>Connecting Hearts — Dating App UI/UX Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/bringing-joy-ngo-website-ui-ux-design.webp</image:loc>
+      <image:title>Bringing Joy to Every Child — NGO Website UI/UX</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/explore-the-world-travel-website-ui-ux.webp</image:loc>
+      <image:title>Explore the World — Travel Website UI/UX</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/iptv-smart-tv-interface-ui-design.webp</image:loc>
+      <image:title>IPTV UI Design — Smart TV &amp; Channel Interface</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/live-tv-streaming-mobile-app-ui-ux.webp</image:loc>
+      <image:title>Live TV Streaming — Mobile App UI/UX Design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/coca-cola-nepal-microsite-mobile-ui-ux.webp</image:loc>
+      <image:title>Coca-Cola Nepal — Microsite &amp; Mobile UX</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/eye-wears-optical-brand-identity-logo-mockups.webp</image:loc>
+      <image:title>Eye Wears — Brand Identity &amp; Logo Mockups</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/lovely-travels-billboard-logo-mockup.webp</image:loc>
+      <image:title>Lovely Travels — Logo, Mockups &amp; Visual Identity</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/electric-pagoda-restaurant-social-media-campaign.webp</image:loc>
+      <image:title>Electric Pagoda — Restaurant Social Media Post Design</image:title>
+    </image:image>
+  </url>
+
+  <!-- Showcase Category Views -->
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?category=uiux-app</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?category=branding-logo</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?category=graphic-advertising</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Portfolio Project Case Studies -->
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=barber-pos-application</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/barber-web-ordering-and-pos-ui-design.webp</image:loc>
+      <image:title>Barber Web Ordering &amp; POS UI</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=android-pos-system</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/android-pos-system-mobile-ui-ux-design.webp</image:loc>
+      <image:title>Android Application &amp; POS System UI</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=cocacola-nepal-mobile</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/coca-cola-nepal-microsite-mobile-ui-ux.webp</image:loc>
+      <image:title>Coca-Cola Nepal — Microsite &amp; Mobile UX</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=travel-tour-booking</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/bookme-world-himalayan-tour-booking-ui.webp</image:loc>
+      <image:title>BookMe World &amp; Travel Booking UI</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=rodhiflix-iptv-platform</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/rodhiflix-streaming-and-iptv-platform-ui.webp</image:loc>
+      <image:title>Rodhiflix UI, IPTV &amp; Media Platforms</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=caro-blood-bank-ui</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/caro-ui-and-blood-bank-dashboard-ui.webp</image:loc>
+      <image:title>Caro UI &amp; Blood Bank Management UI</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=samrat-web-ui</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/samrat-web-and-application-ui-dashboard.webp</image:loc>
+      <image:title>Samrat UI — Web &amp; Application Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=branding-logo-identity</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/brand-identity-guidelines-and-stationery.webp</image:loc>
+      <image:title>Logo Design &amp; Brand Identity Systems</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=graphic-tvc-production</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/digital-signage-and-tvc-motion-production.webp</image:loc>
+      <image:title>Graphic Design, Digital Signage &amp; TVC Production</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=wordpress-web-development</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/wordpress-woocommerce-responsive-web-design.webp</image:loc>
+      <image:title>WordPress, WooCommerce &amp; Responsive Web Dev</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=eyewears-optical-identity</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/eye-wears-optical-brand-identity-logo-mockups.webp</image:loc>
+      <image:title>Eye Wears — Brand Identity &amp; Logo Mockups</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=lovely-travels-identity</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/lovely-travels-billboard-logo-mockup.webp</image:loc>
+      <image:title>Lovely Travels — Logo, Mockups &amp; Visual Identity</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=drinks-brand-logo</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/drinks-com-np-wine-emblem-logo-design.webp</image:loc>
+      <image:title>Drinks.com.np — Beverage Brand Logo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=bachak-studios-logo</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/bachak-studios-cultural-media-logo-design.webp</image:loc>
+      <image:title>Bachak Studios — Cultural Media Brand Identity</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=kisimart-brand-logo</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/kisimart-ecommerce-marketplace-logo-design.webp</image:loc>
+      <image:title>KisiMart — E-Commerce Marketplace Logo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=nibha-clothing-logo</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/nibha-clothing-fashion-monogram-logo-design.webp</image:loc>
+      <image:title>Nibha Clothing — Fashion Apparel Brand Logo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=blood-donation-platform-uiux</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/blood-donation-platform-ui-ux-design.webp</image:loc>
+      <image:title>Saving Lives with Design — Blood Donation Platform UI/UX</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=connecting-hearts-dating-ui</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/connecting-hearts-dating-app-ui-ux-design.webp</image:loc>
+      <image:title>Connecting Hearts — Dating App UI/UX Design</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=ngo-website-uiux</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/bringing-joy-ngo-website-ui-ux-design.webp</image:loc>
+      <image:title>Bringing Joy to Every Child — NGO Website UI/UX</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=explore-world-travel-ui</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/explore-the-world-travel-website-ui-ux.webp</image:loc>
+      <image:title>Explore the World — Travel Website UI/UX</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=iptv-ui-design-behance</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/iptv-smart-tv-interface-ui-design.webp</image:loc>
+      <image:title>IPTV UI Design — Smart TV &amp; Channel Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=live-tv-streaming-uiux</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/live-tv-streaming-mobile-app-ui-ux.webp</image:loc>
+      <image:title>Live TV Streaming — Mobile App UI/UX Design</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=restaurant-social-media-posts</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/electric-pagoda-restaurant-social-media-campaign.webp</image:loc>
+      <image:title>Electric Pagoda — Restaurant Social Media Post Design</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ragimmaskey.vercel.app/?project=promotional-campaign</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://ragimmaskey.vercel.app/assets/images/optimized/cornitos-coolberg-healthy-snack-drink-banner.webp</image:loc>
+      <image:title>Promotional Campaign</image:title>
+    </image:image>
+  </url>
+</urlset>

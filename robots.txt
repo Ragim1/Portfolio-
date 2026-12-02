@@ -1,0 +1,11 @@
+# robots.txt for Ragim Maskey Portfolio
+# CONFIGURATION NOTE: If you attach a custom domain on Vercel or GitHub hosting,
+# update the Sitemap URL below to match your exact canonical production domain.
+
+User-agent: *
+Allow: /
+Allow: /assets/
+Disallow: /node_modules/
+Disallow: /src/
+
+Sitemap: https://ragimmaskey.vercel.app/sitemap.xml
