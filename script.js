@@ -2672,7 +2672,7 @@
   }
 
   function openInquiryModal(discipline, referenceProject) {
-    state.inquiryScope = discipline || 'UI/UX';
+    state.inquiryScope = discipline === 'Graphic Design' ? 'Graphic Design' : 'UI/UX';
     state.inquiryOpen = true;
     state.selectedStudyId = null;
     renderDrawer();
